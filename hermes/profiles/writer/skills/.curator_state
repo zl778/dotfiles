@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/Users/liangzhu/.hermes/profiles/writer/logs/curator/20260714-180221",
-  "last_run_at": "2026-07-14T18:02:21.007061+00:00",
-  "last_run_duration_seconds": 0.952003,
-  "last_run_summary": "auto: 50 marked stale; llm: skipped (consolidation off)",
+  "last_report_path": "/Users/liangzhu/.hermes/profiles/writer/logs/curator/20261210-150403",
+  "last_run_at": "2026-12-10T15:04:03.054340+00:00",
+  "last_run_duration_seconds": 0.415765,
+  "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": "2026-07-02T13:16:34.223865+00:00",
   "paused": false,
-  "run_count": 7
+  "run_count": 9
 }

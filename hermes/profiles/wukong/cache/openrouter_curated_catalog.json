@@ -1,24 +1,12 @@
 {
-  "fetched_at": 1793555667.4330518,
+  "fetched_at": 1797340296.705293,
   "curated": [
     [
-      "anthropic/claude-fable-5.1",
+      "anthropic/claude-fable-5.2",
       "recommended"
     ],
     [
-      "anthropic/claude-fable-5",
-      ""
-    ],
-    [
       "anthropic/claude-opus-5.5",
-      ""
-    ],
-    [
-      "anthropic/claude-opus-5",
-      ""
-    ],
-    [
-      "anthropic/claude-opus-4.8",
       ""
     ],
     [
@@ -26,43 +14,31 @@
       ""
     ],
     [
-      "anthropic/claude-sonnet-5",
-      ""
-    ],
-    [
       "anthropic/claude-haiku-5.5",
       ""
     ],
     [
-      "anthropic/claude-haiku-4.5",
+      "openai/gpt-6.3-astra",
       ""
     ],
     [
-      "openai/gpt-6-astra",
+      "openai/gpt-6.2-astra",
       ""
     ],
     [
-      "openai/gpt-6-astra-pro",
+      "openai/gpt-6.2-astra-pro",
       ""
     ],
     [
-      "openai/gpt-6.1-sol",
+      "openai/gpt-6.2-sol",
       ""
     ],
     [
-      "openai/gpt-6.1-sol-pro",
+      "openai/gpt-6.2-sol-pro",
       ""
     ],
     [
       "openai/gpt-6.1-terra",
-      ""
-    ],
-    [
-      "openai/gpt-6-sol",
-      ""
-    ],
-    [
-      "openai/gpt-6-sol-pro",
       ""
     ],
     [
@@ -86,11 +62,19 @@
       ""
     ],
     [
-      "google/gemini-4-argon",
+      "google/gemini-4-neon",
       ""
     ],
     [
-      "google/gemini-3.1-pro-preview",
+      "google/gemini-4-hydrogen",
+      ""
+    ],
+    [
+      "google/gemini-4-carbon",
+      ""
+    ],
+    [
+      "google/gemini-4-argon",
       ""
     ],
     [
@@ -98,15 +82,7 @@
       ""
     ],
     [
-      "google/gemini-3.7-flash",
-      ""
-    ],
-    [
       "x-ai/grok-4.7",
-      ""
-    ],
-    [
-      "x-ai/grok-4.6",
       ""
     ],
     [
@@ -122,11 +98,11 @@
       ""
     ],
     [
-      "deepseek/deepseek-v4.1-flash-1017",
+      "deepseek/deepseek-v4.1-flash-1214",
       ""
     ],
     [
-      "deepseek/deepseek-v4-flash-0731",
+      "deepseek/deepseek-v4.1-flash-1017",
       ""
     ],
     [
@@ -158,10 +134,6 @@
       ""
     ],
     [
-      "z-ai/glm-5.2",
-      ""
-    ],
-    [
       "xiaomi/mimo-v2.6-pro",
       ""
     ],
@@ -174,31 +146,11 @@
       ""
     ],
     [
-      "xiaomi/mimo-v2.5-pro",
-      ""
-    ],
-    [
-      "tencent/hy4-preview",
-      ""
-    ],
-    [
-      "tencent/hy3",
-      ""
-    ],
-    [
       "stepfun/step-3.7-flash",
       ""
     ],
     [
       "nvidia/nemotron-3-super-120b-a12b",
-      ""
-    ],
-    [
-      "meta/muse-spark-1.2",
-      ""
-    ],
-    [
-      "meta/muse-spark-1.2-contributor",
       ""
     ],
     [
@@ -218,20 +170,12 @@
       ""
     ],
     [
-      "upstage/solar-mini4",
+      "amazon/ergo-1.0",
       ""
     ],
     [
       "openrouter/pareto-code",
       ""
-    ],
-    [
-      "thinkingmachines/inkling:free",
-      "free"
-    ],
-    [
-      "thinkingmachines/inkling-small:free",
-      "free"
     ],
     [
       "nvidia/nemotron-3-ultra-550b-a55b:free",

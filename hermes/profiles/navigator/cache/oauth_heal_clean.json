@@ -1,0 +1,41 @@
+{
+  "openai-codex": [
+    "/Users/liangzhu/.hermes/profiles/navigator/auth.json",
+    null,
+    null,
+    "/Users/liangzhu/.hermes/auth.json",
+    [
+      1796786100972674973,
+      11577,
+      94508403,
+      1796786100979934339
+    ],
+    null
+  ],
+  "xai-oauth": [
+    "/Users/liangzhu/.hermes/profiles/navigator/auth.json",
+    null,
+    null,
+    "/Users/liangzhu/.hermes/auth.json",
+    [
+      1794062575174384407,
+      11576,
+      85690614,
+      1794062575174751611
+    ],
+    null
+  ],
+  "nous": [
+    "/Users/liangzhu/.hermes/profiles/navigator/auth.json",
+    null,
+    null,
+    "/Users/liangzhu/.hermes/auth.json",
+    [
+      1796786100972674973,
+      11577,
+      94508403,
+      1796786100979934339
+    ],
+    null
+  ]
+}

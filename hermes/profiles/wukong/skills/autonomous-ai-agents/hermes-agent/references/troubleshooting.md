@@ -14,7 +14,7 @@
 1. `hermes doctor` — check config and dependencies
 2. `hermes auth` — re-authenticate OAuth providers (or `hermes auth add <provider>`)
 3. Check `.env` has the right API key
-4. **Copilot 403**: `gh auth login` tokens do NOT work for Copilot API. You must use the Copilot-specific OAuth device code flow via `hermes model` → GitHub Copilot.
+4. **GitHub Copilot** (`copilot` / `copilot-acp`) lives in the `github-copilot` labs plugin (`hermes plugins install github-copilot`); sign in with `hermes auth add copilot` — `gh` CLI logins are not read.
 
 ### Changes not taking effect
 - **Tools/skills:** `/reset` starts a new session with updated toolset
@@ -54,12 +54,28 @@ Blunt instruments: `web.cache_ttl_minutes: 1` (min) or
 3. Load explicitly: `hermes -s name` (or the skill's own `/<name>` slash command)
 
 ### Gateway issues
-Check logs first:
+Check logs first — cluster, don't tail. A raw tail of error lines buries the real
+signal under stack frames and repeats:
 ```bash
-grep -i "failed to send\|error" ~/.hermes/logs/gateway.log | tail -20
+grep -E " (ERROR|CRITICAL) " ~/.hermes/logs/gateway.log \
+  | sed -E 's/^[0-9-]+ [0-9:,]+ [A-Z]+ //' | cut -c1-100 \
+  | sort | uniq -c | sort -rn | head -20
 ```
+Then `hermes gateway status` for which profiles actually serve.
 
 Common gateway problems:
+- **A platform logs `requirements not met` or "adapter creation failed"**: the requirement
+  probe reads the venv the gateway *runs*, not the install's `venv/`. Get the real one from
+  `lsof -p <pid> | grep site-packages`, test imports with that venv's `bin/python`, and verify
+  each module individually (the message can name modules that are present).
+- **`a source update is unfinished` on every command**: a stale
+  `installs/<id>/source-completion-pending` marker means the update tail never ran. Re-run
+  `hermes update` — do not hand-delete the marker or the lock files.
+- **Duplicate platform credential across profiles / `This gateway is STANDALONE`**: one token
+  serves one gateway, so the other profiles' bots are silently parked. Settle the routing
+  policy, then `hermes gateway migrate --multiplex`.
+- **Full audit of an install** (all layers, risk-tiered): `references/health-check-audit.md`
+  and `scripts/hermes-health-check.sh`.
 - **Gateway dies on SSH logout**: Enable linger: `sudo loginctl enable-linger $USER`
 - **Gateway dies on WSL2 close**: WSL2 requires `systemd=true` in `/etc/wsl.conf` for systemd services to work. Without it, gateway falls back to `nohup` (dies when session closes).
 - **Gateway crash loop**: Reset the failed state: `systemctl --user reset-failed hermes-gateway`

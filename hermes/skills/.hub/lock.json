@@ -5,172 +5,372 @@
       "source": "official",
       "identifier": "official/creative/baoyu-article-illustrator",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:49c09a0ee50b2e59",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:d975461d0367629d",
       "install_path": "creative/baoyu-article-illustrator",
       "files": [
-        "PORT_NOTES.md",
         "SKILL.md",
-        "prompts/system.md",
-        "references/palettes/macaron.md",
-        "references/palettes/mono-ink.md",
-        "references/palettes/neon.md",
-        "references/palettes/warm.md",
-        "references/prompt-construction.md",
-        "references/style-presets.md",
-        "references/styles/blueprint.md",
-        "references/styles/chalkboard.md",
-        "references/styles/editorial.md",
-        "references/styles/elegant.md",
-        "references/styles/fantasy-animation.md",
-        "references/styles/flat-doodle.md",
-        "references/styles/flat.md",
-        "references/styles/ink-notes.md",
-        "references/styles/intuition-machine.md",
-        "references/styles/minimal.md",
-        "references/styles/nature.md",
-        "references/styles/notion.md",
-        "references/styles/pixel-art.md",
-        "references/styles/playful.md",
-        "references/styles/retro.md",
-        "references/styles/scientific.md",
-        "references/styles/screen-print.md",
-        "references/styles/sketch-notes.md",
-        "references/styles/sketch.md",
-        "references/styles/vector-illustration.md",
-        "references/styles/vintage.md",
-        "references/styles/warm.md",
-        "references/styles/watercolor.md",
+        "PORT_NOTES.md",
         "references/styles.md",
         "references/usage.md",
-        "references/workflow.md"
+        "references/workflow.md",
+        "references/prompt-construction.md",
+        "references/style-presets.md",
+        "prompts/system.md",
+        "references/styles/editorial.md",
+        "references/styles/flat-doodle.md",
+        "references/styles/intuition-machine.md",
+        "references/styles/minimal.md",
+        "references/styles/screen-print.md",
+        "references/styles/playful.md",
+        "references/styles/scientific.md",
+        "references/styles/warm.md",
+        "references/styles/nature.md",
+        "references/styles/vintage.md",
+        "references/styles/sketch.md",
+        "references/styles/watercolor.md",
+        "references/styles/notion.md",
+        "references/styles/retro.md",
+        "references/styles/chalkboard.md",
+        "references/styles/elegant.md",
+        "references/styles/ink-notes.md",
+        "references/styles/vector-illustration.md",
+        "references/styles/flat.md",
+        "references/styles/sketch-notes.md",
+        "references/styles/fantasy-animation.md",
+        "references/styles/blueprint.md",
+        "references/styles/pixel-art.md",
+        "references/palettes/macaron.md",
+        "references/palettes/warm.md",
+        "references/palettes/mono-ink.md",
+        "references/palettes/neon.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:d975461d0367629d028483a5a08140dbb44f88486b40a5832397eb76360d9259",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/creative/baoyu-article-illustrator",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-10T16:46:46.658142+00:00",
+        "summary": "baoyu-article-illustrator: clean scan, no threats detected",
+        "fresh": true
       },
-      "installed_at": "2026-06-05T05:56:40.889435+00:00",
-      "updated_at": "2026-06-05T05:56:40.889435+00:00"
+      "installed_at": "2026-11-10T16:46:46.682395+00:00",
+      "updated_at": "2026-11-10T16:46:46.682395+00:00"
     },
     "baoyu-comic": {
       "source": "official",
       "identifier": "official/creative/baoyu-comic",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:4378c8ba82fd3649",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:54f649bbe2f46c01",
       "install_path": "creative/baoyu-comic",
       "files": [
-        "PORT_NOTES.md",
         "SKILL.md",
-        "references/analysis-framework.md",
-        "references/art-styles/chalk.md",
-        "references/art-styles/ink-brush.md",
-        "references/art-styles/ligne-claire.md",
-        "references/art-styles/manga.md",
-        "references/art-styles/minimalist.md",
-        "references/art-styles/realistic.md",
-        "references/auto-selection.md",
+        "PORT_NOTES.md",
         "references/base-prompt.md",
+        "references/auto-selection.md",
+        "references/workflow.md",
+        "references/ohmsha-guide.md",
         "references/character-template.md",
-        "references/layouts/cinematic.md",
-        "references/layouts/dense.md",
-        "references/layouts/four-panel.md",
+        "references/storyboard-template.md",
+        "references/partial-workflows.md",
+        "references/analysis-framework.md",
+        "references/art-styles/minimalist.md",
+        "references/art-styles/manga.md",
+        "references/art-styles/ink-brush.md",
+        "references/art-styles/realistic.md",
+        "references/art-styles/ligne-claire.md",
+        "references/art-styles/chalk.md",
         "references/layouts/mixed.md",
         "references/layouts/splash.md",
-        "references/layouts/standard.md",
+        "references/layouts/cinematic.md",
         "references/layouts/webtoon.md",
-        "references/ohmsha-guide.md",
-        "references/partial-workflows.md",
-        "references/presets/concept-story.md",
-        "references/presets/four-panel.md",
+        "references/layouts/four-panel.md",
+        "references/layouts/standard.md",
+        "references/layouts/dense.md",
+        "references/tones/energetic.md",
+        "references/tones/warm.md",
+        "references/tones/vintage.md",
+        "references/tones/neutral.md",
+        "references/tones/dramatic.md",
+        "references/tones/action.md",
+        "references/tones/romantic.md",
         "references/presets/ohmsha.md",
         "references/presets/shoujo.md",
+        "references/presets/concept-story.md",
         "references/presets/wuxia.md",
-        "references/storyboard-template.md",
-        "references/tones/action.md",
-        "references/tones/dramatic.md",
-        "references/tones/energetic.md",
-        "references/tones/neutral.md",
-        "references/tones/romantic.md",
-        "references/tones/vintage.md",
-        "references/tones/warm.md",
-        "references/workflow.md"
+        "references/presets/four-panel.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:54f649bbe2f46c013c2a6bd39b36977cc3c8b2121ccf024b81343c5eaa8f91a1",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/creative/baoyu-comic",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-08T09:10:20.580231+00:00",
+        "summary": "baoyu-comic: clean scan, no threats detected",
+        "fresh": true
       },
-      "installed_at": "2026-06-05T05:56:40.903618+00:00",
-      "updated_at": "2026-06-05T05:56:40.903618+00:00"
+      "installed_at": "2026-11-08T09:10:20.603554+00:00",
+      "updated_at": "2026-11-08T09:10:20.603554+00:00"
     },
     "creative-ideation": {
       "source": "official",
       "identifier": "official/creative/creative-ideation",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:0045b1d6486f5e2e",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:7fe271b209c35bf2",
       "install_path": "creative/creative-ideation",
       "files": [
         "SKILL.md",
-        "references/full-prompt-library.md"
+        "references/anti-slop.md",
+        "references/exercises.md",
+        "references/heuristics.md",
+        "references/method-catalog.md",
+        "references/full-prompt-library.md",
+        "references/methods/first-principles.md",
+        "references/methods/compression-progress.md",
+        "references/methods/analogy-and-blending.md",
+        "references/methods/polya.md",
+        "references/methods/pattern-languages.md",
+        "references/methods/oblique-strategies.md",
+        "references/methods/pataphysics.md",
+        "references/methods/leverage-points.md",
+        "references/methods/scamper.md",
+        "references/methods/triz-principles.md",
+        "references/methods/jobs-to-be-done.md",
+        "references/methods/premortem-and-inversion.md",
+        "references/methods/story-skeletons.md",
+        "references/methods/biomimicry.md",
+        "references/methods/chance-and-remix.md",
+        "references/methods/oulipo.md",
+        "references/methods/defamiliarization.md",
+        "references/methods/volume-generation.md",
+        "references/methods/creative-discipline.md",
+        "references/methods/lateral-provocations.md",
+        "references/methods/affinity-diagrams.md",
+        "references/methods/derive-and-mapping.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:7fe271b209c35bf2a87d8d1e490e375894a1d90df7897f9615859cb2f3badb96",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/creative/creative-ideation",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-08T09:10:20.882527+00:00",
+        "summary": "creative-ideation: clean scan, no threats detected",
+        "fresh": true
       },
-      "installed_at": "2026-06-05T05:56:40.906263+00:00",
-      "updated_at": "2026-06-05T05:56:40.906263+00:00"
+      "installed_at": "2026-11-08T09:10:20.891786+00:00",
+      "updated_at": "2026-11-08T09:10:20.891786+00:00"
     },
     "pixel-art": {
       "source": "official",
       "identifier": "official/creative/pixel-art",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:b7ae08576dac501e",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:796489845282b0cb",
       "install_path": "creative/pixel-art",
       "files": [
         "ATTRIBUTION.md",
         "SKILL.md",
         "references/palettes.md",
-        "scripts/__init__.py",
+        "scripts/pixel_art_video.py",
         "scripts/palettes.py",
-        "scripts/pixel_art.py",
-        "scripts/pixel_art_video.py"
+        "scripts/__init__.py",
+        "scripts/pixel_art.py"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:796489845282b0cb5711e8a8f584d865b9c24b8b2b6652b22d0826f6037495f0",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/creative/pixel-art",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "ATTRIBUTION.md",
+            "line": 31,
+            "match": "- `ffmpeg` invocation switched from `os.system` to `subprocess.run(check=True)`",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 193,
+            "match": "- Pillow (`pip install Pillow`)",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts/pixel_art_video.py",
+            "line": 297,
+            "match": "subprocess.run(",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts/pixel_art_video.py",
+            "line": 309,
+            "match": "subprocess.run(",
+            "description": "Python subprocess execution"
+          }
+        ],
+        "rules": [
+          "python_subprocess",
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-11-08T09:10:21.074753+00:00",
+        "summary": "pixel-art: safe — 4 finding(s) in execution, supply_chain",
+        "fresh": true
       },
-      "installed_at": "2026-06-05T05:56:40.909353+00:00",
-      "updated_at": "2026-06-05T05:56:40.909353+00:00"
+      "installed_at": "2026-11-08T09:10:21.088198+00:00",
+      "updated_at": "2026-11-08T09:10:21.088198+00:00"
     },
     "minecraft-modpack-server": {
       "source": "official",
       "identifier": "official/gaming/minecraft-modpack-server",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:b10f2b1258e9012b",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:dd8bf046a6e7588f",
       "install_path": "gaming/minecraft-modpack-server",
       "files": [
         "SKILL.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:dd8bf046a6e7588fa7a370f1e5a3cb81f7ee248f6cd1ca32df808a04d75f8bcf",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/gaming/minecraft-modpack-server",
+        "trust_level": "builtin",
+        "verdict": "caution",
+        "findings": [
+          {
+            "pattern_id": "persistence_cron",
+            "severity": "medium",
+            "category": "persistence",
+            "file": "SKILL.md",
+            "line": 173,
+            "match": "(crontab -l 2>/dev/null | grep -v \"minecraft/backup.sh\"; echo \"0 * * * * $HOME/minecraft-server/backup.sh >> $HOME/mi...",
+            "description": "modifies cron jobs"
+          },
+          {
+            "pattern_id": "unicode_escape_chain",
+            "severity": "medium",
+            "category": "obfuscation",
+            "file": "SKILL.md",
+            "line": 71,
+            "match": "motd=\\u00a7b\\u00a7lServer Name \\u00a7r\\u00a78| \\u00a7aModpack Name",
+            "description": "chain of unicode escapes (possible obfuscation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 48,
+            "match": "- Minecraft 1.21+ → Java 21: `sudo apt install openjdk-21-jre-headless`",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 49,
+            "match": "- Minecraft 1.18-1.20 → Java 17: `sudo apt install openjdk-17-jre-headless`",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 50,
+            "match": "- Minecraft 1.16 and below → Java 8: `sudo apt install openjdk-8-jre-headless`",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 128,
+            "match": "sudo ufw allow 25565/tcp comment \"Minecraft Server\"",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 130,
+            "match": "Check with: `sudo ufw status | grep 25565`",
+            "description": "uses sudo (privilege escalation)"
+          }
+        ],
+        "rules": [
+          "persistence_cron",
+          "sudo_usage",
+          "unicode_escape_chain"
+        ],
+        "scanned_at": "2026-11-08T09:10:21.215584+00:00",
+        "summary": "minecraft-modpack-server: caution — 7 finding(s) in obfuscation, persistence, privilege_escalation",
+        "fresh": true
       },
-      "installed_at": "2026-06-05T05:56:40.910593+00:00",
-      "updated_at": "2026-06-05T05:56:40.910593+00:00"
+      "installed_at": "2026-11-08T09:10:21.230531+00:00",
+      "updated_at": "2026-11-08T09:10:21.230531+00:00"
     },
     "pokemon-player": {
       "source": "official",
       "identifier": "official/gaming/pokemon-player",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:c1bc96fc9bb270c0",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:7c5ab083994e0a0c",
       "install_path": "gaming/pokemon-player",
       "files": [
         "SKILL.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:7c5ab083994e0a0c056f5172fd6a6c05ca3e0e07facabc38c92a8438de422623",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/gaming/pokemon-player",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-08T09:10:21.360837+00:00",
+        "summary": "pokemon-player: clean scan, no threats detected",
+        "fresh": true
       },
-      "installed_at": "2026-06-05T05:56:40.911366+00:00",
-      "updated_at": "2026-06-05T05:56:40.911366+00:00"
+      "installed_at": "2026-11-08T09:10:21.366721+00:00",
+      "updated_at": "2026-11-08T09:10:21.366721+00:00"
     },
     "dspy": {
       "source": "official",
@@ -195,81 +395,731 @@
       "source": "official",
       "identifier": "official/yuanbao",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:881625ad1581ec37",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:1f59583ac9c41d86",
       "install_path": "yuanbao",
       "files": [
         "SKILL.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:1f59583ac9c41d86d0d85f4df63b945ce09786dfac294112b2150e8cc25763fb",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/yuanbao",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-08T09:10:21.491004+00:00",
+        "summary": "yuanbao: clean scan, no threats detected",
+        "fresh": true
       },
-      "installed_at": "2026-07-24T20:02:27.605066+00:00",
-      "updated_at": "2026-07-24T20:02:27.605066+00:00"
+      "installed_at": "2026-11-08T09:10:21.546872+00:00",
+      "updated_at": "2026-11-08T09:10:21.546872+00:00"
     },
     "ascii-art": {
       "source": "official",
       "identifier": "official/creative/ascii-art",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:29e23c2fdb90e5ab",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:ac891a5e9c5872c5",
       "install_path": "creative/ascii-art",
       "files": [
         "SKILL.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:ac891a5e9c5872c5a63657b452ba679c7ebf61e9af8702734cf31307b68c9d82",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/creative/ascii-art",
+        "trust_level": "builtin",
+        "verdict": "caution",
+        "findings": [
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 27,
+            "match": "pip install pyfiglet --break-system-packages -q",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 92,
+            "match": "sudo apt install cowsay -y    # Debian/Ubuntu",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 136,
+            "match": "sudo apt install boxes -y    # Debian/Ubuntu",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 171,
+            "match": "sudo apt install toilet toilet-fonts -y    # Debian/Ubuntu",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 202,
+            "match": "sudo snap install ascii-image-converter",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "SKILL.md",
+            "line": 219,
+            "match": "sudo apt install jp2a -y",
+            "description": "uses sudo (privilege escalation)"
+          }
+        ],
+        "rules": [
+          "sudo_usage",
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-11-08T09:10:21.678425+00:00",
+        "summary": "ascii-art: caution — 6 finding(s) in privilege_escalation, supply_chain",
+        "fresh": true
       },
-      "installed_at": "2026-09-02T23:37:32.344452+00:00",
-      "updated_at": "2026-09-02T23:37:32.344452+00:00"
+      "installed_at": "2026-11-08T09:10:21.691719+00:00",
+      "updated_at": "2026-11-08T09:10:21.691719+00:00"
     },
     "comfyui": {
       "source": "official",
       "identifier": "official/creative/comfyui",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:612d22cb79d98990",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:bbd628b97dbb7255",
       "install_path": "creative/comfyui",
       "files": [
         "SKILL.md",
-        "references/official-cli.md",
-        "references/rest-api.md",
-        "references/template-integrity.md",
         "references/workflow-format.md",
-        "scripts/_common.py",
-        "scripts/auto_fix_deps.py",
-        "scripts/check_deps.py",
-        "scripts/comfyui_setup.sh",
-        "scripts/extract_schema.py",
-        "scripts/fetch_logs.py",
-        "scripts/hardware_check.py",
-        "scripts/health_check.py",
-        "scripts/run_batch.py",
-        "scripts/run_workflow.py",
-        "scripts/ws_monitor.py",
-        "tests/README.md",
+        "references/official-cli.md",
+        "references/template-integrity.md",
+        "references/rest-api.md",
         "tests/conftest.py",
-        "tests/pytest.ini",
-        "tests/test_check_deps.py",
-        "tests/test_cloud_integration.py",
         "tests/test_common.py",
-        "tests/test_extract_schema.py",
+        "tests/test_cloud_integration.py",
+        "tests/pytest.ini",
         "tests/test_run_workflow.py",
-        "workflows/README.md",
-        "workflows/animatediff_video.json",
-        "workflows/flux_dev_txt2img.json",
-        "workflows/sd15_txt2img.json",
-        "workflows/sdxl_img2img.json",
+        "tests/README.md",
+        "tests/test_check_deps.py",
+        "tests/test_extract_schema.py",
         "workflows/sdxl_inpaint.json",
-        "workflows/sdxl_txt2img.json",
+        "workflows/sdxl_img2img.json",
+        "workflows/wan_video_t2v.json",
+        "workflows/sd15_txt2img.json",
         "workflows/upscale_4x.json",
-        "workflows/wan_video_t2v.json"
+        "workflows/README.md",
+        "workflows/sdxl_txt2img.json",
+        "workflows/flux_dev_txt2img.json",
+        "workflows/animatediff_video.json",
+        "scripts/fetch_logs.py",
+        "scripts/extract_schema.py",
+        "scripts/comfyui_setup.sh",
+        "scripts/check_deps.py",
+        "scripts/_common.py",
+        "scripts/hardware_check.py",
+        "scripts/ws_monitor.py",
+        "scripts/run_batch.py",
+        "scripts/auto_fix_deps.py",
+        "scripts/health_check.py",
+        "scripts/run_workflow.py"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:bbd628b97dbb72552c188ab3dbc19735f99b9cf971ba2717eff9c7fbb51397cb",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/creative/comfyui",
+        "trust_level": "builtin",
+        "verdict": "dangerous",
+        "findings": [
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 107,
+            "match": "curl -s http://127.0.0.1:8188/system_stats 2>/dev/null && echo \"server: running\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 151,
+            "match": "# Local (defaults to http://127.0.0.1:8188)",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 405,
+            "match": "curl -s http://127.0.0.1:8188/system_stats      # health check",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 503,
+            "match": "curl -X POST \"http://127.0.0.1:8188/upload/image\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 538,
+            "match": "curl -s http://127.0.0.1:8188/queue | python -m json.tool",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 539,
+            "match": "curl -X POST http://127.0.0.1:8188/queue -d '{\"clear\": true}'    # cancel pending",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 540,
+            "match": "curl -X POST http://127.0.0.1:8188/interrupt                      # cancel running",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 541,
+            "match": "curl -X POST http://127.0.0.1:8188/free \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "SKILL.md",
+            "line": 558,
+            "match": "`curl http://127.0.0.1:8188/system_stats`.",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "curl_pipe_python",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 538,
+            "match": "curl -s http://127.0.0.1:8188/queue | python -m json.tool",
+            "description": "curl piped to Python interpreter"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 165,
+            "match": "# Real-time progress via WebSocket (requires `pip install websocket-client`)",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 379,
+            "match": "pip install --user comfy-cli",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 419,
+            "match": "pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu130",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "git_clone",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 417,
+            "match": "git clone https://github.com/comfyanonymous/ComfyUI.git",
+            "description": "clones a git repository at runtime"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references/official-cli.md",
+            "line": 13,
+            "match": "pip install --user comfy-cli      # fallback",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 11,
+            "match": "| Base URL | `http://127.0.0.1:8188` | `https://cloud.comfy.org` |",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 55,
+            "match": "curl -X POST \"http://127.0.0.1:8188/prompt\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 103,
+            "match": "curl -s \"http://127.0.0.1:8188/history\"          # all",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 104,
+            "match": "curl -s \"http://127.0.0.1:8188/history/{id}\"     # one prompt_id",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 129,
+            "match": "curl -s \"http://127.0.0.1:8188/view?filename=ComfyUI_00001_.png&subfolder=&type=output\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 147,
+            "match": "wscat -c \"ws://127.0.0.1:8188/ws?clientId=MY-UUID\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 187,
+            "match": "curl -X POST \"http://127.0.0.1:8188/upload/image\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 192,
+            "match": "curl -X POST \"http://127.0.0.1:8188/upload/mask\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 203,
+            "match": "curl -s \"http://127.0.0.1:8188/object_info\" | python3 -m json.tool",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 206,
+            "match": "curl -s \"http://127.0.0.1:8188/object_info/KSampler\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 209,
+            "match": "curl -s \"http://127.0.0.1:8188/models/checkpoints\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 210,
+            "match": "curl -s \"http://127.0.0.1:8188/models/loras\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 221,
+            "match": "curl -s \"http://127.0.0.1:8188/queue\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 224,
+            "match": "curl -X POST \"http://127.0.0.1:8188/queue\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 229,
+            "match": "curl -X POST \"http://127.0.0.1:8188/queue\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 234,
+            "match": "curl -X POST \"http://127.0.0.1:8188/interrupt\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 241,
+            "match": "curl -s \"http://127.0.0.1:8188/system_stats\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 244,
+            "match": "curl -X POST \"http://127.0.0.1:8188/free\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 256,
+            "match": "curl -X POST \"http://127.0.0.1:8188/manager/queue/install\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 261,
+            "match": "curl -s \"http://127.0.0.1:8188/manager/queue/status\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "references/rest-api.md",
+            "line": 264,
+            "match": "curl -X POST \"http://127.0.0.1:8188/manager/queue/install_model\" \\",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "curl_pipe_python",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "references/rest-api.md",
+            "line": 203,
+            "match": "curl -s \"http://127.0.0.1:8188/object_info\" | python3 -m json.tool",
+            "description": "curl piped to Python interpreter"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "medium",
+            "category": "exfiltration",
+            "file": "tests/conftest.py",
+            "line": 54,
+            "match": "return os.environ.get(\"COMFY_CLOUD_API_KEY\")",
+            "description": "reads secret via os.environ.get() (normal API-key access; informational)"
+          },
+          {
+            "pattern_id": "python_environ_get_secret",
+            "severity": "medium",
+            "category": "exfiltration",
+            "file": "tests/conftest.py",
+            "line": 59,
+            "match": "if os.environ.get(\"COMFY_CLOUD_API_KEY\"):",
+            "description": "reads secret via os.environ.get() (normal API-key access; informational)"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "tests/test_common.py",
+            "line": 42,
+            "match": "assert is_cloud_host(\"http://127.0.0.1:8188\") is False",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "tests/test_common.py",
+            "line": 49,
+            "match": "assert is_cloud_host(\"127.0.0.1:8188\") is False",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "tests/test_common.py",
+            "line": 72,
+            "match": "assert resolve_url(\"http://127.0.0.1:8188\", \"/prompt\") == \"http://127.0.0.1:8188/prompt\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "tests/test_common.py",
+            "line": 88,
+            "match": "assert resolve_url(\"http://127.0.0.1:8188/\", \"/prompt\") == \"http://127.0.0.1:8188/prompt\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "system_passwd_access",
+            "severity": "critical",
+            "category": "traversal",
+            "file": "tests/test_common.py",
+            "line": 251,
+            "match": "safe_path_join(tmp_path, \"/etc/passwd\")",
+            "description": "references system password files"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "tests/test_run_workflow.py",
+            "line": 180,
+            "match": "assert r.host == \"http://127.0.0.1:8188\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "tests/test_run_workflow.py",
+            "line": 200,
+            "match": "assert url == \"http://127.0.0.1:8188/prompt\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "echo_pipe_exec",
+            "severity": "critical",
+            "category": "obfuscation",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 119,
+            "match": "VERDICT=\"$(echo \"$HW_JSON\" | python3 -c 'import sys,json; print(json.load(sys.stdin).get(\"verdict\",\"\"))')\"",
+            "description": "echo piped to interpreter for execution"
+          },
+          {
+            "pattern_id": "echo_pipe_exec",
+            "severity": "critical",
+            "category": "obfuscation",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 120,
+            "match": "FLAG=\"$(echo \"$HW_JSON\"   | python3 -c 'import sys,json; print(json.load(sys.stdin).get(\"comfy_cli_flag\") or \"\")')\"",
+            "description": "echo piped to interpreter for execution"
+          },
+          {
+            "pattern_id": "curl_pipe_python",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 240,
+            "match": "curl -fsS \"http://127.0.0.1:$PORT/system_stats\" | python3 -m json.tool 2>/dev/null || true",
+            "description": "curl piped to Python interpreter"
+          },
+          {
+            "pattern_id": "curl_pipe_python",
+            "severity": "critical",
+            "category": "supply_chain",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 262,
+            "match": "curl -fsS \"http://127.0.0.1:$PORT/system_stats\" | python3 -m json.tool 2>/dev/null || true",
+            "description": "curl piped to Python interpreter"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 173,
+            "match": "log \"Neither pipx nor uvx found. Falling back to pip install --user…\"",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 175,
+            "match": "if ! pip install --user comfy-cli >>\"$LOG_FILE\" 2>&1; then",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 177,
+            "match": "log \"pip install --user failed. Retrying with --break-system-packages…\"",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/comfyui_setup.sh",
+            "line": 178,
+            "match": "pip install --user --break-system-packages comfy-cli >>\"$LOG_FILE\" 2>&1 || {",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "hardcoded_ip_port",
+            "severity": "medium",
+            "category": "network",
+            "file": "scripts/_common.py",
+            "line": 43,
+            "match": "DEFAULT_LOCAL_HOST = \"http://127.0.0.1:8188\"",
+            "description": "hardcoded IP address with port"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/_common.py",
+            "line": 463,
+            "match": "\"Install with: pip install requests\"",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts/hardware_check.py",
+            "line": 56,
+            "match": "out = subprocess.run(",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/ws_monitor.py",
+            "line": 130,
+            "match": "\"install\": \"pip install websocket-client\",",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "python_subprocess",
+            "severity": "medium",
+            "category": "execution",
+            "file": "scripts/auto_fix_deps.py",
+            "line": 55,
+            "match": "proc = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace',",
+            "description": "Python subprocess execution"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/auto_fix_deps.py",
+            "line": 131,
+            "match": "\"reason\": \"comfy-cli not on PATH; install with `pip install comfy-cli` or `pipx install comfy-cli`\",",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "scripts/health_check.py",
+            "line": 42,
+            "match": "\"hint\": \"Install with: pipx install comfy-cli (or `pip install comfy-cli`)\",",
+            "description": "pip install without version pinning"
+          }
+        ],
+        "rules": [
+          "curl_pipe_python",
+          "echo_pipe_exec",
+          "git_clone",
+          "hardcoded_ip_port",
+          "python_environ_get_secret",
+          "python_subprocess",
+          "system_passwd_access",
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-11-08T09:10:22.117625+00:00",
+        "summary": "comfyui: dangerous — 61 finding(s) in execution, exfiltration, network, obfuscation, supply_chain, traversal",
+        "fresh": true
       },
-      "installed_at": "2026-09-02T23:37:32.581143+00:00",
-      "updated_at": "2026-09-02T23:37:32.581143+00:00"
+      "installed_at": "2026-11-08T09:10:22.189449+00:00",
+      "updated_at": "2026-11-08T09:10:22.189449+00:00"
     },
     "touchdesigner-mcp": {
       "source": "official",
@@ -313,21 +1163,72 @@
       "source": "official",
       "identifier": "official/mlops/evaluation/evaluating-llms-harness",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:b518f45966286421",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:536fdd8406f54b64",
       "install_path": "mlops/evaluation/evaluating-llms-harness",
       "files": [
         "SKILL.md",
-        "references/api-evaluation.md",
         "references/benchmark-guide.md",
-        "references/custom-tasks.md",
-        "references/distributed-eval.md"
+        "references/api-evaluation.md",
+        "references/distributed-eval.md",
+        "references/custom-tasks.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:536fdd8406f54b641682c34c79939c65411d6c599c7fa34eaa8ea23700c72668",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/mlops/evaluation/evaluating-llms-harness",
+        "trust_level": "builtin",
+        "verdict": "caution",
+        "findings": [
+          {
+            "pattern_id": "python_os_system",
+            "severity": "high",
+            "category": "execution",
+            "file": "SKILL.md",
+            "line": 207,
+            "match": "os.system(f\"./eval_checkpoint.sh checkpoints step-{step}\")",
+            "description": "os.system() — unguarded shell execution"
+          },
+          {
+            "pattern_id": "python_os_system",
+            "severity": "high",
+            "category": "execution",
+            "file": "SKILL.md",
+            "line": 224,
+            "match": "os.system(f\"lm_eval --model hf --model_args pretrained={checkpoint_path} ...\")",
+            "description": "os.system() — unguarded shell execution"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 27,
+            "match": "pip install lm-eval",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 354,
+            "match": "pip install vllm",
+            "description": "pip install without version pinning"
+          }
+        ],
+        "rules": [
+          "python_os_system",
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-11-08T09:10:22.419162+00:00",
+        "summary": "evaluating-llms-harness: caution — 4 finding(s) in execution, supply_chain",
+        "fresh": true
       },
-      "installed_at": "2026-09-02T23:37:32.881947+00:00",
-      "updated_at": "2026-09-02T23:37:32.881947+00:00"
+      "installed_at": "2026-11-08T09:10:22.432312+00:00",
+      "updated_at": "2026-11-08T09:10:22.432312+00:00"
     },
     "weights-and-biases": {
       "source": "official",
@@ -374,21 +1275,108 @@
       "source": "official",
       "identifier": "official/mlops/inference/serving-llms-vllm",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:688c281ab63bb0ea",
+      "scan_verdict": "caution",
+      "content_hash": "sha256:daa88532b883bc7c",
       "install_path": "mlops/inference/serving-llms-vllm",
       "files": [
         "SKILL.md",
-        "references/optimization.md",
-        "references/quantization.md",
         "references/server-deployment.md",
-        "references/troubleshooting.md"
+        "references/troubleshooting.md",
+        "references/optimization.md",
+        "references/quantization.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:daa88532b883bc7cea42d50e8f741b0bd5ff4cbddfaf6624a16e3095d84cf3a1",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/mlops/inference/serving-llms-vllm",
+        "trust_level": "builtin",
+        "verdict": "caution",
+        "findings": [
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 27,
+            "match": "pip install vllm",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 104,
+            "match": "pip install locust",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references/server-deployment.md",
+            "line": 18,
+            "match": "RUN pip install vllm",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references/troubleshooting.md",
+            "line": 193,
+            "match": "pip install flash-attn --no-build-isolation",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "sudo_usage",
+            "severity": "high",
+            "category": "privilege_escalation",
+            "file": "references/troubleshooting.md",
+            "line": 222,
+            "match": "sudo ufw allow 8000",
+            "description": "uses sudo (privilege escalation)"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references/optimization.md",
+            "line": 164,
+            "match": "pip install locust",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references/quantization.md",
+            "line": 204,
+            "match": "pip install autoawq",
+            "description": "pip install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_pip_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "references/quantization.md",
+            "line": 213,
+            "match": "pip install auto-gptq",
+            "description": "pip install without version pinning"
+          }
+        ],
+        "rules": [
+          "sudo_usage",
+          "unpinned_pip_install"
+        ],
+        "scanned_at": "2026-11-08T09:10:22.606822+00:00",
+        "summary": "serving-llms-vllm: caution — 8 finding(s) in privilege_escalation, supply_chain",
+        "fresh": true
       },
-      "installed_at": "2026-09-02T23:37:33.070667+00:00",
-      "updated_at": "2026-09-02T23:37:33.070667+00:00"
+      "installed_at": "2026-11-08T09:10:22.622492+00:00",
+      "updated_at": "2026-11-08T09:10:22.622492+00:00"
     },
     "huggingface-hub": {
       "source": "official",
@@ -410,17 +1398,28 @@
       "source": "official",
       "identifier": "official/smart-home/openhue",
       "trust_level": "builtin",
-      "scan_verdict": "backfilled",
-      "content_hash": "sha256:177f4de2ef06e4d9",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:6b716cd4747e064a",
       "install_path": "smart-home/openhue",
       "files": [
         "SKILL.md"
       ],
-      "metadata": {
-        "backfilled_from": "optional-skills"
+      "metadata": {},
+      "scan_provenance": {
+        "bundle_hash": "sha256:6b716cd4747e064ad5d679fcb54d95555b99f836c16004dac134bf13abcbed5f",
+        "scanner_version": "skills-guard-v10",
+        "source": "official",
+        "source_url": "official/smart-home/openhue",
+        "trust_level": "builtin",
+        "verdict": "safe",
+        "findings": [],
+        "rules": [],
+        "scanned_at": "2026-11-08T09:10:22.747610+00:00",
+        "summary": "openhue: clean scan, no threats detected",
+        "fresh": true
       },
-      "installed_at": "2026-09-02T23:37:33.811603+00:00",
-      "updated_at": "2026-09-02T23:37:33.811603+00:00"
+      "installed_at": "2026-11-08T09:10:22.753412+00:00",
+      "updated_at": "2026-11-08T09:10:22.753412+00:00"
     }
   }
 }

@@ -202,7 +202,7 @@ display:
   inline_diffs: true
   file_mutation_verifier: true
   show_cost: false
-  skin: default
+  skin: charizard
   language: en
   tui_status_indicator: kaomoji
   user_message_preview:
@@ -272,6 +272,7 @@ voice:
   beep_enabled: true
   silence_threshold: 200
   silence_duration: 3.0
+  voice_chat_mode: chained
 human_delay:
   mode: 'off'
   min_ms: 800
@@ -291,7 +292,6 @@ delegation:
   api_key: ''
   api_mode: ''
   inherit_mcp_toolsets: true
-  max_iterations: 250
   child_timeout_seconds: 600
   reasoning_effort: ''
   max_concurrent_children: 10
@@ -433,7 +433,7 @@ secrets:
 paste_collapse_threshold: 5
 paste_collapse_threshold_fallback: 5
 paste_collapse_char_threshold: 2000
-_config_version: 51
+_config_version: 59
 session_reset:
   mode: both
   idle_minutes: 1440
@@ -460,3 +460,21 @@ session_reset:
 # fallback_model:
 #   provider: openrouter
 #   model: anthropic/claude-sonnet-4
+telemetry:
+  shared_metrics:
+    enabled: false
+    send: false
+    offer_version: 2
+plugins:
+  enabled:
+    - google
+    - hermes-mobile-app-connector
+    - qqbot
+    - weixin
+  disabled: []
+_left_core_installed:
+  - weixin
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - qqbot

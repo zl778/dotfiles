@@ -1,1 +1,3 @@
 User's Obsidian PKM vault at ~/Library/Mobile Documents/iCloud~md~obsidian/Documents/PKM (PARA system, iCloud sync). uses 00_Inbox, 10_Projects, 20_Areas, 30_Resources, 90_Archives with underscores instead of spaces. word-collector.py script appends vocabulary entries to this vault. dotfiles unified repo at ~/dotfiles/ synced to github.com/zl778/dotfiles.
+§
+本机 Hermes 是多 agent 架构：default(Supervisor 定位) + engineer/navigator/operator/researcher/writer/wukong 六个专用 profile，各含独立 SOUL、模型、skills、记忆；profile 目录在 ~/.hermes/profiles/<名>/，default 在 ~/.hermes 根目录。

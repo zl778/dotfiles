@@ -97,6 +97,7 @@ browser:
     loopback_host_alias: host.docker.internal
   cloud_provider: local
   use_gateway: false
+  executable_path: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
 checkpoints:
   enabled: false
   max_snapshots: 20
@@ -362,6 +363,7 @@ voice:
   beep_enabled: true
   silence_threshold: 200
   silence_duration: 3
+  voice_chat_mode: chained
 human_delay:
   mode: 'off'
   min_ms: 800
@@ -384,7 +386,6 @@ delegation:
   api_key: ''
   api_mode: ''
   inherit_mcp_toolsets: true
-  max_iterations: 250
   child_timeout_seconds: 600
   reasoning_effort: ''
   max_concurrent_children: 5
@@ -561,7 +562,7 @@ secrets:
 paste_collapse_threshold: 5
 paste_collapse_threshold_fallback: 5
 paste_collapse_char_threshold: 2000
-_config_version: 51
+_config_version: 59
 session_reset:
   mode: none
   idle_minutes: 1440
@@ -615,7 +616,12 @@ known_plugin_toolsets:
   webhook:
     - homeassistant
 plugins:
-  enabled: []
+  enabled:
+    - google
+    - hermes-mobile-app-connector
+    - qqbot
+    - weixin
+  disabled: []
 _left_core_scoped:
   - homeassistant
 
@@ -642,3 +648,8 @@ _left_core_scoped:
 #   model: anthropic/claude-sonnet-4
 _left_core_installed:
   - homeassistant
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - qqbot
+  - weixin

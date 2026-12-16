@@ -1,0 +1,13 @@
+{
+  "bundle_hash": "sha256:54f649bbe2f46c013c2a6bd39b36977cc3c8b2121ccf024b81343c5eaa8f91a1",
+  "scanner_version": "skills-guard-v10",
+  "source": "official",
+  "source_url": "official/creative/baoyu-comic",
+  "trust_level": "builtin",
+  "verdict": "safe",
+  "findings": [],
+  "rules": [],
+  "scanned_at": "2026-11-08T09:10:20.580231+00:00",
+  "summary": "baoyu-comic: clean scan, no threats detected",
+  "fresh": true
+}

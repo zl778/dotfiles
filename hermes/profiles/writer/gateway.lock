@@ -1,0 +1,1 @@
+{"pid": 2904, "kind": "hermes-gateway", "argv": ["/Users/liangzhu/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--external-supervisor"], "start_time": 179740056605, "hermes_home": "/Users/liangzhu/.hermes/profiles/writer", "pidns": null}

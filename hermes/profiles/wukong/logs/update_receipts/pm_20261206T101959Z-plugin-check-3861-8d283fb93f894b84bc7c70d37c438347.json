@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "feature_list": null,
+  "finished_at": "2026-12-06T10:19:59.841372+00:00",
+  "kind": "plugin-check",
+  "outcome": "ok",
+  "platform": null,
+  "plugin_checks": [
+    {
+      "class": "catalog",
+      "current": "d491bd91ef74d7e8791b1dda7d9600ca1a26add5",
+      "latest": "d491bd91ef74d7e8791b1dda7d9600ca1a26add5",
+      "min_hermes": ">=0.22.3",
+      "name": "weixin",
+      "needs_fixing": null,
+      "reason": "",
+      "update_available": false
+    }
+  ],
+  "refusal": null,
+  "schema": 1,
+  "started_at": "2026-12-06T10:19:59.841349+00:00",
+  "steps": [],
+  "update_id": null,
+  "venv_rebuild": null,
+  "warnings": []
+}

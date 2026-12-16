@@ -1,0 +1,53 @@
+{
+  "bundle_hash": "sha256:796489845282b0cb5711e8a8f584d865b9c24b8b2b6652b22d0826f6037495f0",
+  "scanner_version": "skills-guard-v10",
+  "source": "official",
+  "source_url": "official/creative/pixel-art",
+  "trust_level": "builtin",
+  "verdict": "safe",
+  "findings": [
+    {
+      "pattern_id": "python_subprocess",
+      "severity": "medium",
+      "category": "execution",
+      "file": "ATTRIBUTION.md",
+      "line": 31,
+      "match": "- `ffmpeg` invocation switched from `os.system` to `subprocess.run(check=True)`",
+      "description": "Python subprocess execution"
+    },
+    {
+      "pattern_id": "unpinned_pip_install",
+      "severity": "medium",
+      "category": "supply_chain",
+      "file": "SKILL.md",
+      "line": 193,
+      "match": "- Pillow (`pip install Pillow`)",
+      "description": "pip install without version pinning"
+    },
+    {
+      "pattern_id": "python_subprocess",
+      "severity": "medium",
+      "category": "execution",
+      "file": "scripts/pixel_art_video.py",
+      "line": 297,
+      "match": "subprocess.run(",
+      "description": "Python subprocess execution"
+    },
+    {
+      "pattern_id": "python_subprocess",
+      "severity": "medium",
+      "category": "execution",
+      "file": "scripts/pixel_art_video.py",
+      "line": 309,
+      "match": "subprocess.run(",
+      "description": "Python subprocess execution"
+    }
+  ],
+  "rules": [
+    "python_subprocess",
+    "unpinned_pip_install"
+  ],
+  "scanned_at": "2026-11-08T09:10:21.074753+00:00",
+  "summary": "pixel-art: safe \u2014 4 finding(s) in execution, supply_chain",
+  "fresh": true
+}

@@ -1,597 +1,736 @@
 {
-  "version": 2,
+  "version": 5,
+  "desc_limit": 60,
   "manifest": {
     "apple/DESCRIPTION.md": [
       1779338219149382683,
-      137
-    ],
-    "apple/apple-reminders/SKILL.md": [
-      1780067758196972332,
-      3606
+      137,
+      22286971,
+      1795947512893020410,
+      "a0c16363f096c201d06a67ab424b3d9d"
     ],
     "apple/macos-computer-use/SKILL.md": [
       1779338219149956521,
-      7309
-    ],
-    "apple/imessage/SKILL.md": [
-      1779338219149827520,
-      2442
-    ],
-    "apple/findmy/SKILL.md": [
-      1779338219149713936,
-      3709
-    ],
-    "apple/apple-notes/SKILL.md": [
-      1784923241549800966,
-      2394
+      7309,
+      22286236,
+      1795947512891486156,
+      "952838b1bf9a5c26643f1eccc486f3f7"
     ],
     "research/DESCRIPTION.md": [
       1779338219197778029,
-      179
-    ],
-    "research/blocked-page-recovery/SKILL.md": [
-      1786729709317796891,
-      5152
+      179,
+      22286972,
+      1795947512896683417,
+      "e7c50d312d69f35ac7fae94423f1974d"
     ],
     "research/grounded-citations/SKILL.md": [
-      1786729709318328267,
-      11231
+      1793650365672548110,
+      12644,
+      83948478,
+      1795947512895715998,
+      "03a41bc3b06db1139382ebc259282f19"
     ],
     "research/blogwatcher/SKILL.md": [
       1779338219198136990,
-      5111
+      5111,
+      22286245,
+      1795947512895931290,
+      "e91c3057734943b1acc9f592a1f9781c"
     ],
     "research/competitor-news-monitor/SKILL.md": [
-      1786729709318107058,
-      4501
+      1788898435574271057,
+      4619,
+      73699657,
+      1795947512896105458,
+      "81445419176c38884a6f948b0a899940"
     ],
     "research/polymarket/SKILL.md": [
       1779338219198393576,
-      2985
-    ],
-    "research/llm-wiki/SKILL.md": [
-      1786729709318506017,
-      20121
-    ],
-    "research/arxiv/SKILL.md": [
-      1786729709317663932,
-      10075
+      2985,
+      22286251,
+      1795947512896600250,
+      "d9b8babebf16754cf59fb9f9961c902c"
     ],
     "research/research-paper-writing/SKILL.md": [
       1786729709318793143,
-      72170
+      72170,
+      69390458,
+      1795947512898312795,
+      "dfcad78d3c0a34177bbd03c8ac1a4dea"
     ],
     "gaming/DESCRIPTION.md": [
       1779338219180563850,
-      129
+      129,
+      22286973,
+      1795947512901758802,
+      "a3bd47dc1c5712fcaa9dd628912fffa2"
     ],
     "gaming/minecraft-modpack-server/SKILL.md": [
       1779338219180691684,
-      6559
+      6559,
+      22286324,
+      1795947512901688761,
+      "ae7fc686db9b157cadba63472351355c"
     ],
     "gaming/pokemon-player/SKILL.md": [
       1779338219180828685,
-      8709
+      8709,
+      22286326,
+      1795947512901888553,
+      "c8f00c03e73b5c69ec73a3097d0f8021"
     ],
     "social-media/DESCRIPTION.md": [
       1779338219205727718,
-      151
-    ],
-    "social-media/xurl/SKILL.md": [
-      1784923241561352876,
-      16345
+      151,
+      22286974,
+      1795947512902086511,
+      "d54f750ff827117e4b40c9f76d64fb00"
     ],
     "devops/kanban-worker/SKILL.md": [
       1780725339954984450,
-      12575
+      12575,
+      25542906,
+      1795947512923372054,
+      "c460fd31ab7f9099b5f932e8695bf6c3"
     ],
     "devops/webhook-subscriptions/SKILL.md": [
       1779338219179436257,
-      6836
+      6836,
+      22286334,
+      1795947512923552596,
+      "5f6f320390bf8d8adfa35b5ca5011223"
     ],
     "devops/kanban-orchestrator/SKILL.md": [
       1780638806572693799,
-      15831
+      15831,
+      25807316,
+      1795947512923712347,
+      "faeb2e229cab1edeeafce00d26574487"
     ],
     "devops/sdlc-review/SKILL.md": [
       1786729709307969166,
-      9073
+      9073,
+      69390512,
+      1795947512923884972,
+      "4f6bbdf50453f1211664da81faa23dad"
     ],
     "yuanbao/SKILL.md": [
       1779338219207557857,
-      3795
+      3795,
+      22286338,
+      1795947512924080472,
+      "b73426462883d98c609c67aad916fda2"
     ],
     "data-science/DESCRIPTION.md": [
       1779338219178897670,
-      137
+      137,
+      22286975,
+      1795947512924446640,
+      "ba2fa273a640f191dfe8907b02b09d2d"
     ],
     "data-science/jupyter-live-kernel/SKILL.md": [
       1779338219179011212,
-      5285
+      5285,
+      22286341,
+      1795947512924374556,
+      "532542fe355f70968ac175dcaba793b3"
     ],
     "software-development/hermes-s6-container-supervision/SKILL.md": [
       1779680106663329940,
-      11474
+      11474,
+      22286344,
+      1795947512924730724,
+      "b57f1a724a68ff0c901d6a256809ec4d"
     ],
     "software-development/planning-and-spiking/SKILL.md": [
       1780726240827475415,
-      10562
+      10562,
+      25544102,
+      1795947512925072724,
+      "8c88715a42d2c9b1df68240d9b6b1689"
     ],
     "software-development/debugging/SKILL.md": [
       1783261074362358815,
-      12833
+      12833,
+      54124859,
+      1795947512925701601,
+      "1d20e312fb1108122afd32bf4592a754"
     ],
     "software-development/inspecting-hermes-desktop-dom/SKILL.md": [
-      1785356099088437406,
-      6204
+      1789849530140696101,
+      6250,
+      73699660,
+      1795947512925867434,
+      "5d41e96e9bbc7ffcbeea2677509011e4"
     ],
-    "software-development/hermes-agent-skill-authoring/SKILL.md": [
-      1786729709319305852,
-      14438
+    "software-development/github/SKILL.md": [
+      1788295679489580013,
+      2446,
+      91598985,
+      1796140297805619209,
+      "0369eea527f7241672f33a41b68a2351"
     ],
     "software-development/code-quality/SKILL.md": [
       1780724358991521220,
-      6634
-    ],
-    "software-development/simplify-code/SKILL.md": [
-      1784923241562905669,
-      14702
+      6634,
+      25542389,
+      1795947512927954855,
+      "4c2a260d1c836be2ecd3362235eaca43"
     ],
     "software-development/subagent-driven-development/SKILL.md": [
       1783403660433981169,
-      11593
+      11593,
+      54708454,
+      1795947512928407773,
+      "976c9ddba31c79517d94910a03c63395"
     ],
-    "software-development/dogfood/SKILL.md": [
-      1786729709319143560,
-      6324
+    "web/DESCRIPTION.md": [
+      1788295679494352183,
+      137,
+      71989758,
+      1795947512929018441,
+      "69c9c9f9aef6a0719d0d71082120a8b1"
+    ],
+    "web/blocked-page-recovery/SKILL.md": [
+      1789849530141382469,
+      5175,
+      73699685,
+      1795947512928946357,
+      "5cf72239b3e644d7e83ee973b3694609"
     ],
     "mlops/DESCRIPTION.md": [
       1779338219184745508,
-      162
+      162,
+      22286976,
+      1795947512931693529,
+      "45341c86e8004a1f68a39a02212ca520"
     ],
     "mlops/research/DESCRIPTION.md": [
       1779338219188495955,
-      113
+      113,
+      22286977,
+      1795947512930061443,
+      "3790d5323f4088cb0267b326dbe71435"
     ],
     "mlops/research/dspy/SKILL.md": [
       1779338219188614122,
-      15220
+      15220,
+      22286377,
+      1795947512929987693,
+      "57c75410ad0aa000cf3cd07bdbab3ada"
     ],
     "mlops/vector-databases/DESCRIPTION.md": [
       1779338219189132460,
-      125
+      125,
+      22286979,
+      1795947512930237360,
+      "62293576c69dc74552f92c7091aa194b"
     ],
     "mlops/huggingface-hub/SKILL.md": [
       1784923241556970877,
-      3715
+      3715,
+      64491106,
+      1795947512930413444,
+      "3b6693b0a82b064c2333e207d669cc7d"
     ],
     "mlops/training/DESCRIPTION.md": [
       1779338219189026167,
-      150
+      150,
+      22286981,
+      1795947512930585444,
+      "16896da337f86bc9619222b9f5971c5b"
     ],
     "mlops/models/DESCRIPTION.md": [
       1779338219187708199,
-      253
+      253,
+      22286982,
+      1795947512931619654,
+      "37fb4eab6c7e9544e125663c5070fe55"
     ],
     "mlops/models/audiocraft/SKILL.md": [
       1779338219187830283,
-      16189
+      16189,
+      22286385,
+      1795947512931127028,
+      "b31b747626e2caad9df8bb60c490f1e8"
     ],
     "mlops/models/segment-anything/SKILL.md": [
       1779338219188182452,
-      13372
+      13372,
+      22286390,
+      1795947512931548571,
+      "5c7ed8a33bae0f4d7e7cef463b31c866"
     ],
     "mlops/inference/DESCRIPTION.md": [
       1779338219185984560,
-      161
+      161,
+      22286983,
+      1795947512932501864,
+      "8d1c86eb713db536af0c5808b0b6ee7f"
     ],
     "mlops/inference/obliteratus/SKILL.md": [
       1779338219186711149,
-      15464
+      15464,
+      22286403,
+      1795947512932165822,
+      "28578b8b2d253fd0a21ea0f8ba58b22f"
     ],
     "mlops/inference/serving-llms-vllm/SKILL.md": [
       1784923241557195175,
-      9335
+      9335,
+      65204928,
+      1795947512932897032,
+      "4078be167d9bae3b9dbb4b6310ec1d66"
     ],
     "mlops/inference/llama-cpp/SKILL.md": [
       1779338219186106019,
-      8880
+      8880,
+      22286416,
+      1795947512933406325,
+      "528314737055dc7a5b5087f375ba85c5"
     ],
     "mlops/evaluation/DESCRIPTION.md": [
       1779338219184854509,
-      126
+      126,
+      22286984,
+      1795947512933602158,
+      "b41f99e179262dbecd0a5763059dc862"
     ],
     "mlops/evaluation/evaluating-llms-harness/SKILL.md": [
       1784923241555850678,
-      12204
+      12204,
+      65204954,
+      1795947512933987201,
+      "3085e22cc0833c9ca798d5c959e633d7"
     ],
     "mlops/evaluation/weights-and-biases/SKILL.md": [
       1784923241556722578,
-      12676
+      12676,
+      64491112,
+      1795947512934351618,
+      "8411ac3c8393e5ac0d81cfe64a79b0eb"
     ],
     "inference-sh/DESCRIPTION.md": [
       1779338219183485748,
-      706
+      706,
+      22286986,
+      1795947512934571869,
+      "2491f671d934f3f97250d01d40f8ada9"
     ],
     "hermes-desktop-plugins/SKILL.md": [
       1784568908063184307,
-      8849
+      8849,
+      62227253,
+      1795947512934759702,
+      "531620141f6768d9c8959a0132fe33fd"
     ],
     "mcp/DESCRIPTION.md": [
       1779338219183614999,
-      216
+      216,
+      22286987,
+      1795947512935117078,
+      "34f9ecfa7a119b48fa715fb10d2d28ea"
     ],
     "mcp/native-mcp/SKILL.md": [
       1779338219183738125,
-      12365
+      12365,
+      22286433,
+      1795947512935240078,
+      "00727530728fd9653b8417670329e7ec"
     ],
     "gifs/DESCRIPTION.md": [
       1779338219180945228,
-      109
+      109,
+      22286989,
+      1795947512935453037,
+      "05be22b747e6661c4cde63721dfb6167"
     ],
     "diagramming/DESCRIPTION.md": [
       1779338219179538800,
-      159
+      159,
+      22286991,
+      1795947512938465168,
+      "8743becc642f166e802658d20fbbb468"
     ],
     "github/DESCRIPTION.md": [
       1779338219181059604,
-      167
+      167,
+      22286992,
+      1795947512940125213,
+      "0b08886f2ab6b7045f4ee77c9848d65d"
     ],
     "github/github-auth/SKILL.md": [
       1786729709308338792,
-      11949
+      11949,
+      69390525,
+      1795947512938935461,
+      "a6cc2f94fcc6b0378825677c97b1a2b6"
     ],
     "github/github-repo-management/SKILL.md": [
       1786729709309234085,
-      13727
+      13727,
+      69390529,
+      1795947512939289836,
+      "354b0f93a4357880eabee6d5ae9c9dfc"
     ],
     "github/github-pr-workflow/SKILL.md": [
       1786729709309069626,
-      10034
+      10034,
+      69390534,
+      1795947512939665712,
+      "2c3f33c63b55d2d3bea733d5a786b68b"
     ],
     "github/github-issue-to-pr/SKILL.md": [
       1786729709308638459,
-      6058
+      6058,
+      69390539,
+      1795947512940046755,
+      "deaf9baccfcae99ac22d997996966f84"
     ],
     "github/github-code-review/SKILL.md": [
       1786729709308505584,
-      13614
+      13614,
+      69390543,
+      1795947512940418255,
+      "f32dd13e8958bf73fbbc7abc199161dd"
     ],
     "github/github-issues/SKILL.md": [
       1786729709308848876,
-      9312
-    ],
-    "github/codebase-inspection/SKILL.md": [
-      1779338219181181063,
-      3628
+      9312,
+      69390545,
+      1795947512940600339,
+      "4d0f216afe54be21c034f37a1bd8cbcd"
     ],
     "note-taking/DESCRIPTION.md": [
       1779338219189239377,
-      146
+      146,
+      22286993,
+      1795947512940985007,
+      "da7083e903d53abdf96d06c456959494"
     ],
     "note-taking/obsidian/SKILL.md": [
       1780378889593640689,
-      4661
+      4661,
+      23632243,
+      1795947512941276591,
+      "59af17cb371c2703a7c516120a96b4a8"
     ],
     "red-teaming/godmode/SKILL.md": [
       1780638806573388388,
-      20044
+      20044,
+      25807328,
+      1795947512942014800,
+      "39613dd22b45a50144a653d877a1f085"
     ],
     "hermes-themes/SKILL.md": [
       1784708779091243026,
-      7119
+      7119,
+      63162230,
+      1795947512942371968,
+      "97ad201a07bf750369b714ef4a2db260"
     ],
     "creative/DESCRIPTION.md": [
       1779338219151033322,
-      116
+      116,
+      22286994,
+      1795947512948350938,
+      "46e64cc16943251684fdc5126fddf033"
     ],
     "creative/creative-ideation/SKILL.md": [
       1779338219165844482,
-      6318
+      6318,
+      22286483,
+      1795947512943499637,
+      "da2a0cdb9c00097a34d64aa06a86a032"
     ],
     "creative/comfyui/SKILL.md": [
       1786729709305383954,
-      24075
-    ],
-    "creative/baoyu-infographic/SKILL.md": [
-      1779338219159486139,
-      10434
-    ],
-    "creative/ascii-video/SKILL.md": [
-      1786729709305206662,
-      15011
+      24075,
+      69390586,
+      1795947512945925725,
+      "97339e4b24b7899453da00c9cf8e1058"
     ],
     "creative/touchdesigner-mcp/SKILL.md": [
       1784923241555638506,
-      15269
+      15269,
+      64491178,
+      1795947512947518937,
+      "9282549eb3220e3860ae34d0554e7434"
     ],
     "creative/excalidraw/SKILL.md": [
       1784923241554681895,
-      7297
-    ],
-    "creative/claude-design/SKILL.md": [
-      1782971783880399483,
-      25117
+      7297,
+      64491186,
+      1795947512948115354,
+      "e1806918c77b476cbf102c22b32302fc"
     ],
     "creative/ascii-art/SKILL.md": [
       1786729709304970286,
-      10552
-    ],
-    "creative/design-md/SKILL.md": [
-      1784923241554439388,
-      8477
+      10552,
+      69390602,
+      1795947512948275146,
+      "09ecdab1bcc55405e4a4c665328017d5"
     ],
     "creative/baoyu-comic/SKILL.md": [
       1779338219156738200,
-      14621
-    ],
-    "creative/popular-web-designs/SKILL.md": [
-      1779338219170559145,
-      9722
-    ],
-    "creative/manim-video/SKILL.md": [
-      1786729709307161165,
-      12150
+      14621,
+      22286668,
+      1795947512950579859,
+      "c62c9cc5a90de6be84b210dc4197f70b"
     ],
     "creative/pixel-art/SKILL.md": [
       1779338219169981598,
-      7581
+      7581,
+      22286756,
+      1795947512951244361,
+      "1f9936bc5a514887d733b37387e7579e"
     ],
     "creative/pretext/SKILL.md": [
       1786729709307481416,
-      13959
+      13959,
+      69390626,
+      1795947512951591611,
+      "1e36f446c5e49ea93bfc05d20c0561ad"
     ],
     "creative/baoyu-article-illustrator/SKILL.md": [
       1779338219153904220,
-      10131
-    ],
-    "creative/humanizer/SKILL.md": [
-      1784102691061467600,
-      34463
-    ],
-    "creative/p5js/SKILL.md": [
-      1786729709307321332,
-      27534
-    ],
-    "creative/architecture-diagram/SKILL.md": [
-      1779338219151155573,
-      5830
+      10131,
+      22286800,
+      1795947512955133493,
+      "73cb5b3d63761a4fc57049a08999e182"
     ],
     "creative/sketch/SKILL.md": [
       1784923241555151700,
-      9788
+      9788,
+      64491199,
+      1795947512955558786,
+      "220b1bd8df07f03cc38c1e2c958e1654"
     ],
     "domain/DESCRIPTION.md": [
       1779338219180014804,
-      1142
+      1142,
+      22286996,
+      1795947512956003995,
+      "f27d74bf6c3d3d7612c81d51b7e473b7"
     ],
     "email/DESCRIPTION.md": [
       1779338219180130054,
-      101
-    ],
-    "email/himalaya/SKILL.md": [
-      1782047518088828459,
-      7272
+      101,
+      22286997,
+      1795947512956187454,
+      "4be60e6df2eb4b9cba8ddad557e41057"
     ],
     "email/email-inbox-triage/SKILL.md": [
-      1786729709308085875,
-      4057
+      1789505017581602722,
+      5447,
+      73699687,
+      1795947512956361204,
+      "b286da3f85c70cefde0c16ba5ae5d2d4"
     ],
     "smart-home/DESCRIPTION.md": [
       1779338219205512966,
-      123
+      123,
+      22286998,
+      1795947512956773705,
+      "5f5fb77733c94873570240416065c71a"
     ],
     "smart-home/openhue/SKILL.md": [
       1784923241561065201,
-      2843
+      2843,
+      64491201,
+      1795947512956699080,
+      "b94b282a4c262ad52da54246003e9f63"
     ],
     "autonomous-ai-agents/DESCRIPTION.md": [
       1779338219150068814,
-      211
-    ],
-    "autonomous-ai-agents/claude-code/SKILL.md": [
-      1786729709304010910,
-      34281
-    ],
-    "autonomous-ai-agents/codex/SKILL.md": [
-      1784923241550439984,
-      5738
+      211,
+      22286999,
+      1795947512956959164,
+      "c60a15744ecd672feb6fcce626191da4"
     ],
     "autonomous-ai-agents/dynamic-workflow/SKILL.md": [
       1783368471069373152,
-      13616
+      13616,
+      54711288,
+      1795947512957089539,
+      "dab966f5d2b18af76c36bea1aa412b75"
     ],
     "autonomous-ai-agents/hermes-agent/SKILL.md": [
-      1784923241550995041,
-      11962
+      1796144989026506580,
+      16199,
+      91762800,
+      1796144989027068960,
+      "9e45dc6b8ef258f6bfa9346342a63324"
     ],
     "autonomous-ai-agents/merge-reconciler/SKILL.md": [
       1786729709304747453,
-      7606
+      7606,
+      69390682,
+      1795947512958873210,
+      "14a5373c69f5ab52b802adce5bce09bf"
     ],
     "autonomous-ai-agents/computer-use/SKILL.md": [
-      1786729709304202410,
-      16461
-    ],
-    "autonomous-ai-agents/opencode/SKILL.md": [
-      1779338219150916404,
-      7259
+      1793650365650701506,
+      17989,
+      83948509,
+      1795947512959032918,
+      "a2e6fb37f6a6ef3c0dd7e1ffc2a91c53"
     ],
     "productivity/DESCRIPTION.md": [
       1779338219189474046,
-      114
+      114,
+      22287000,
+      1795947512964201304,
+      "7caf452e2390224547d187f56a51dfcd"
     ],
     "productivity/nano-pdf/SKILL.md": [
       1784923241558933682,
-      1605
-    ],
-    "productivity/maps/SKILL.md": [
-      1786729709312774508,
-      6705
-    ],
-    "productivity/teams-meeting-pipeline/SKILL.md": [
-      1786729709316049763,
-      6816
+      1605,
+      64491232,
+      1795947512959528419,
+      "1791bdf3ea2c7ac7d23e8fcc1e02a775"
     ],
     "productivity/session-librarian/SKILL.md": [
       1786729709315883221,
-      4827
+      4827,
+      69390692,
+      1795947512959685711,
+      "ba81e5098bbcb5e4f58a2c00a4817ea5"
     ],
     "productivity/box/SKILL.md": [
       1786729709309913336,
-      11697
+      11697,
+      69390705,
+      1795947512960388129,
+      "fbbb4fd55c5f733d3eb8505bab916754"
     ],
     "productivity/linear/SKILL.md": [
       1779338219190398137,
-      14782
+      14782,
+      22286874,
+      1795947512960698713,
+      "ed876a6e8a57974e7eaf52addd3080ee"
     ],
     "productivity/xlsx/SKILL.md": [
       1786729709316442139,
-      9655
+      9655,
+      79762396,
+      1795947512961812924,
+      "51fdfc85876e59d09fa1b3fde66fc724"
     ],
     "productivity/pdf/SKILL.md": [
-      1786729709313360259,
-      12244
+      1794062037168452769,
+      15308,
+      85570843,
+      1795947512963708886,
+      "1e050a7169a74ce6e5b4ffa56ced11d4"
     ],
     "productivity/document-to-action-items/SKILL.md": [
-      1786729709310966380,
-      3966
+      1794062037167867022,
+      3913,
+      85570845,
+      1795947512963932136,
+      "aed140e0f3db49b334eb4361d18fab3e"
     ],
     "productivity/meeting-action-items/SKILL.md": [
-      1786729709312899800,
-      3808
-    ],
-    "productivity/notion/SKILL.md": [
-      1781165383372184710,
-      14629
-    ],
-    "productivity/airtable/SKILL.md": [
-      1786729709309736044,
-      11314
+      1794062037168045896,
+      3798,
+      85570847,
+      1795947512964113470,
+      "51406f94bc25b9f4255b1c08612236b2"
     ],
     "productivity/product-price-monitor/SKILL.md": [
-      1786729709315745721,
-      4400
+      1793650365672321405,
+      4396,
+      83948538,
+      1795947512964357387,
+      "8ff58e988ddcd1e4396f57f0448ef197"
     ],
-    "productivity/powerpoint/SKILL.md": [
-      1786729709314965261,
-      10781
+    "productivity/tender-response-drafting/SKILL.md": [
+      1795246687838032667,
+      11553,
+      89120332,
+      1795947512964852638,
+      "a57026243ac7cabd420f06ee642fcb39"
     ],
-    "productivity/google-workspace/SKILL.md": [
-      1786729709312535424,
-      13670
+    "productivity/microsoft-office/SKILL.md": [
+      1794062037168245853,
+      8073,
+      85570883,
+      1795947512966742309,
+      "9bccd32cd61dd982fd13700f71b1cd4e"
     ],
     "productivity/weekly-review-planning/SKILL.md": [
-      1786729709316164013,
-      3975
+      1794062037168650435,
+      3955,
+      85570885,
+      1795947512966903684,
+      "430e548f8f95bd83f3366fcfe2708452"
     ],
     "productivity/ocr-and-documents/SKILL.md": [
       1786729709313074841,
-      5784
+      5784,
+      69390778,
+      1795947512967303768,
+      "ad991a43c2e183791b2deef704f1387e"
     ],
     "productivity/ocr-and-documents/DESCRIPTION.md": [
       1779338219191297477,
-      147
+      147,
+      69390774,
+      1795947512967073434,
+      "cf863ba968d5213253b2bc8a71271147"
     ],
     "productivity/tui-widgets/SKILL.md": [
       1784708779091774302,
-      6672
+      6672,
+      63162330,
+      1795947512967471602,
+      "5f3c53ee412c06a6e0021b34cc554863"
     ],
     "productivity/docx/SKILL.md": [
-      1786729709311243838,
-      10395
+      1795207322479867554,
+      13650,
+      89095870,
+      1795947512968695271,
+      "27f0debc78e360df8b5f37c432568ffc"
     ],
     "productivity/petdex/SKILL.md": [
       1782332425258107861,
-      3534
+      3534,
+      48227746,
+      1795947512968846688,
+      "2adca43f182d11a3ef226e97ee323a1f"
     ],
     "media/DESCRIPTION.md": [
       1779338219183845501,
-      139
-    ],
-    "media/youtube-content/SKILL.md": [
-      1786729709309379419,
-      3538
+      139,
+      22287001,
+      1795947512969190855,
+      "b81c64a758bcccdc7efb83ba5e48d779"
     ],
     "media/spotify/SKILL.md": [
       1779338219184312838,
-      6319
+      6319,
+      22286966,
+      1795947512969118355,
+      "749f2e399914776d50f62ebb22fe6a2c"
     ],
     "media/music-and-audio/SKILL.md": [
       1780724360172121699,
-      7123
-    ],
-    "media/gif-search/SKILL.md": [
-      1781165383371335709,
-      2720
+      7123,
+      25542393,
+      1795947512969533814,
+      "c55cebc486a25d942f191fd6dc5ac48c"
     ]
   },
   "skills": [
     {
-      "skill_name": "apple-notes",
-      "category": "apple",
-      "frontmatter_name": "apple-notes",
-      "description": "Manage Apple Notes via memo CLI: create, search, edit.",
-      "platforms": [
-        "macos"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "apple-reminders",
-      "category": "apple",
-      "frontmatter_name": "apple-reminders",
-      "description": "Apple Reminders via remindctl: add, list, complete.",
-      "platforms": [
-        "macos"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "findmy",
-      "category": "apple",
-      "frontmatter_name": "findmy",
-      "description": "Track Apple devices/AirTags via FindMy.app on macOS.",
-      "platforms": [
-        "macos"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "imessage",
-      "category": "apple",
-      "frontmatter_name": "imessage",
-      "description": "Send and receive iMessages/SMS via the imsg CLI on macOS.",
-      "platforms": [
-        "macos"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
       "skill_name": "macos-computer-use",
       "category": "apple",
       "frontmatter_name": "macos-computer-use",
-      "description": "Drive the macOS desktop in the background — screenshots, ...",
+      "rel": "apple/macos-computer-use/SKILL.md",
+      "description": "Drive the macOS desktop in the background — screenshots...",
       "platforms": [
         "macos"
       ],
@@ -599,48 +738,17 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "claude-code",
-      "category": "autonomous-ai-agents",
-      "frontmatter_name": "claude-code",
-      "description": "Delegate coding to Claude Code CLI (features, PRs).",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "codex",
-      "category": "autonomous-ai-agents",
-      "frontmatter_name": "codex",
-      "description": "Delegate coding to OpenAI Codex CLI (features, PRs).",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "computer-use",
       "category": "autonomous-ai-agents",
       "frontmatter_name": "computer-use",
-      "description": "Drive the desktop in the background without stealing focus.",
+      "rel": "autonomous-ai-agents/computer-use/SKILL.md",
+      "description": "Drive the desktop background-first; escalate on signal.",
       "platforms": [
         "macos",
         "windows",
@@ -650,26 +758,32 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "dynamic-workflow",
       "category": "autonomous-ai-agents",
       "frontmatter_name": "dynamic-workflow",
-      "description": "Orchestrate large fan-out work as a plan-in-code \"workflo...",
+      "rel": "autonomous-ai-agents/dynamic-workflow/SKILL.md",
+      "description": "Orchestrate large fan-out work as a plan-in-code...",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "hermes-agent",
       "category": "autonomous-ai-agents",
       "frontmatter_name": "hermes-agent",
+      "rel": "autonomous-ai-agents/hermes-agent/SKILL.md",
       "description": "Use, configure, theme, extend, and orchestrate Hermes Agent.",
       "platforms": [
         "linux",
@@ -680,13 +794,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "merge-reconciler",
       "category": "autonomous-ai-agents",
       "frontmatter_name": "merge-reconciler",
+      "rel": "autonomous-ai-agents/merge-reconciler/SKILL.md",
       "description": "Neutral third-party resolution of agent merge conflicts.",
       "platforms": [
         "linux",
@@ -697,47 +814,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "opencode",
-      "category": "autonomous-ai-agents",
-      "frontmatter_name": "opencode",
-      "description": "Delegate coding to OpenCode CLI (features, PR review).",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "architecture-diagram",
-      "category": "creative",
-      "frontmatter_name": "architecture-diagram",
-      "description": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "ascii-art",
       "category": "creative",
       "frontmatter_name": "ascii-art",
+      "rel": "creative/ascii-art/SKILL.md",
       "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii.",
       "platforms": [
         "linux",
@@ -748,30 +834,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "ascii-video",
-      "category": "creative",
-      "frontmatter_name": "ascii-video",
-      "description": "ASCII video: convert video/audio to colored ASCII MP4/GIF.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "baoyu-article-illustrator",
       "category": "creative",
       "frontmatter_name": "baoyu-article-illustrator",
+      "rel": "creative/baoyu-article-illustrator/SKILL.md",
       "description": "Article illustrations: type × style × palette consistency.",
       "platforms": [
         "linux",
@@ -782,13 +854,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "baoyu-comic",
       "category": "creative",
       "frontmatter_name": "baoyu-comic",
+      "rel": "creative/baoyu-comic/SKILL.md",
       "description": "Knowledge comics (知识漫画): educational, biography, tutorial.",
       "platforms": [
         "linux",
@@ -799,47 +874,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "baoyu-infographic",
-      "category": "creative",
-      "frontmatter_name": "baoyu-infographic",
-      "description": "Infographics: 21 layouts x 21 styles (信息图, 可视化).",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "claude-design",
-      "category": "creative",
-      "frontmatter_name": "claude-design",
-      "description": "Design one-off HTML artifacts (landing, deck, prototype).",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "comfyui",
       "category": "creative",
       "frontmatter_name": "comfyui",
+      "rel": "creative/comfyui/SKILL.md",
       "description": "Generate images, video, and audio via diffusion workflows.",
       "platforms": [
         "macos",
@@ -850,13 +894,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "creative-ideation",
       "category": "creative",
       "frontmatter_name": "ideation",
+      "rel": "creative/creative-ideation/SKILL.md",
       "description": "Generate project ideas via creative constraints.",
       "platforms": [
         "linux",
@@ -867,30 +914,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "design-md",
-      "category": "creative",
-      "frontmatter_name": "design-md",
-      "description": "Author/validate/export Google's DESIGN.md token spec files.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "excalidraw",
       "category": "creative",
       "frontmatter_name": "excalidraw",
+      "rel": "creative/excalidraw/SKILL.md",
       "description": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
       "platforms": [
         "linux",
@@ -901,64 +934,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "humanizer",
-      "category": "creative",
-      "frontmatter_name": "humanizer",
-      "description": "Humanize text: strip AI-isms and add real voice.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "manim-video",
-      "category": "creative",
-      "frontmatter_name": "manim-video",
-      "description": "Manim CE animations: 3Blue1Brown math/algo videos.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "p5js",
-      "category": "creative",
-      "frontmatter_name": "p5js",
-      "description": "p5.js sketches: gen art, shaders, interactive, 3D.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "pixel-art",
       "category": "creative",
       "frontmatter_name": "pixel-art",
+      "rel": "creative/pixel-art/SKILL.md",
       "description": "Pixel art w/ era palettes (NES, Game Boy, PICO-8).",
       "platforms": [
         "linux",
@@ -969,30 +954,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "popular-web-designs",
-      "category": "creative",
-      "frontmatter_name": "popular-web-designs",
-      "description": "54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "pretext",
       "category": "creative",
       "frontmatter_name": "pretext",
+      "rel": "creative/pretext/SKILL.md",
       "description": "Build creative browser demos with DOM-free text layout.",
       "platforms": [
         "linux",
@@ -1003,13 +974,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "sketch",
       "category": "creative",
       "frontmatter_name": "sketch",
+      "rel": "creative/sketch/SKILL.md",
       "description": "Throwaway HTML mockups: 2-3 design variants to compare.",
       "platforms": [
         "linux",
@@ -1020,13 +994,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "touchdesigner-mcp",
       "category": "creative",
       "frontmatter_name": "touchdesigner-mcp",
+      "rel": "creative/touchdesigner-mcp/SKILL.md",
       "description": "Control TouchDesigner via twozero MCP.",
       "platforms": [
         "linux",
@@ -1037,13 +1014,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "jupyter-live-kernel",
       "category": "data-science",
       "frontmatter_name": "jupyter-live-kernel",
+      "rel": "data-science/jupyter-live-kernel/SKILL.md",
       "description": "Iterative Python via live Jupyter kernel (hamelnb).",
       "platforms": [
         "linux",
@@ -1054,14 +1034,17 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "kanban-orchestrator",
       "category": "devops",
       "frontmatter_name": "kanban-orchestrator",
-      "description": "Decomposition playbook + anti-temptation rules for an orc...",
+      "rel": "devops/kanban-orchestrator/SKILL.md",
+      "description": "Decomposition playbook + anti-temptation rules for an...",
       "platforms": [
         "linux",
         "macos",
@@ -1071,14 +1054,17 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "kanban-worker",
       "category": "devops",
       "frontmatter_name": "kanban-worker",
-      "description": "Pitfalls, examples, and edge cases for Hermes Kanban work...",
+      "rel": "devops/kanban-worker/SKILL.md",
+      "description": "Pitfalls, examples, and edge cases for Hermes Kanban...",
       "platforms": [
         "linux",
         "macos",
@@ -1088,13 +1074,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "sdlc-review",
       "category": "devops",
       "frontmatter_name": "sdlc-review",
+      "rel": "devops/sdlc-review/SKILL.md",
       "description": "Review Kanban handoffs and route verified outcomes.",
       "platforms": [
         "linux",
@@ -1107,13 +1096,16 @@
           "kanban"
         ],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "webhook-subscriptions",
       "category": "devops",
       "frontmatter_name": "webhook-subscriptions",
+      "rel": "devops/webhook-subscriptions/SKILL.md",
       "description": "Webhook subscriptions: event-driven agent runs.",
       "platforms": [
         "linux",
@@ -1124,13 +1116,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "email-inbox-triage",
       "category": "email",
       "frontmatter_name": "email-inbox-triage",
+      "rel": "email/email-inbox-triage/SKILL.md",
       "description": "Triage an inbox: prioritize threads, draft replies safely.",
       "platforms": [
         "linux",
@@ -1141,30 +1136,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "himalaya",
-      "category": "email",
-      "frontmatter_name": "himalaya",
-      "description": "Himalaya CLI: IMAP/SMTP email from terminal.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "minecraft-modpack-server",
       "category": "gaming",
       "frontmatter_name": "minecraft-modpack-server",
+      "rel": "gaming/minecraft-modpack-server/SKILL.md",
       "description": "Host modded Minecraft servers (CurseForge, Modrinth).",
       "platforms": [
         "linux",
@@ -1174,13 +1155,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "pokemon-player",
       "category": "gaming",
       "frontmatter_name": "pokemon-player",
+      "rel": "gaming/pokemon-player/SKILL.md",
       "description": "Play Pokemon via headless emulator + RAM reads.",
       "platforms": [
         "linux",
@@ -1191,30 +1175,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "codebase-inspection",
-      "category": "github",
-      "frontmatter_name": "codebase-inspection",
-      "description": "Inspect codebases w/ pygount: LOC, languages, ratios.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "github-auth",
       "category": "github",
       "frontmatter_name": "github-auth",
+      "rel": "github/github-auth/SKILL.md",
       "description": "GitHub auth setup: HTTPS tokens, SSH keys, gh CLI login.",
       "platforms": [
         "linux",
@@ -1225,13 +1195,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "github-code-review",
       "category": "github",
       "frontmatter_name": "github-code-review",
+      "rel": "github/github-code-review/SKILL.md",
       "description": "Review PRs: diffs, inline comments via gh or REST.",
       "platforms": [
         "linux",
@@ -1242,13 +1215,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "github-issue-to-pr",
       "category": "github",
       "frontmatter_name": "github-issue-to-pr",
+      "rel": "github/github-issue-to-pr/SKILL.md",
       "description": "Carry a GitHub issue to a verified PR with honest CI state.",
       "platforms": [
         "linux",
@@ -1259,13 +1235,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "github-issues",
       "category": "github",
       "frontmatter_name": "github-issues",
+      "rel": "github/github-issues/SKILL.md",
       "description": "Create, triage, label, assign GitHub issues via gh or REST.",
       "platforms": [
         "linux",
@@ -1276,13 +1255,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "github-pr-workflow",
       "category": "github",
       "frontmatter_name": "github-pr-workflow",
+      "rel": "github/github-pr-workflow/SKILL.md",
       "description": "GitHub PR lifecycle: branch, commit, open, CI, merge.",
       "platforms": [
         "linux",
@@ -1293,13 +1275,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "github-repo-management",
       "category": "github",
       "frontmatter_name": "github-repo-management",
+      "rel": "github/github-repo-management/SKILL.md",
       "description": "Clone/create/fork repos; manage remotes, releases.",
       "platforms": [
         "linux",
@@ -1310,13 +1295,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "hermes-desktop-plugins",
       "category": "hermes-desktop-plugins",
       "frontmatter_name": "hermes-desktop-plugins",
+      "rel": "hermes-desktop-plugins/SKILL.md",
       "description": "Write desktop app plugins that add UI panes and commands.",
       "platforms": [
         "linux",
@@ -1327,13 +1315,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "hermes-themes",
       "category": "hermes-themes",
       "frontmatter_name": "hermes-themes",
+      "rel": "hermes-themes/SKILL.md",
       "description": "Author a Hermes color theme that skins every surface.",
       "platforms": [
         "linux",
@@ -1344,13 +1335,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "native-mcp",
       "category": "mcp",
       "frontmatter_name": "native-mcp",
+      "rel": "mcp/native-mcp/SKILL.md",
       "description": "MCP client: connect servers, register tools (stdio/HTTP).",
       "platforms": [
         "linux",
@@ -1361,43 +1355,32 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "gif-search",
-      "category": "media",
-      "frontmatter_name": "gif-search",
-      "description": "Search/download GIFs from Tenor via curl + jq.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "music-and-audio",
       "category": "media",
       "frontmatter_name": "music-and-audio",
-      "description": "Songwriting craft, AI music generation (Suno/HeartMuLa/Au...",
+      "rel": "media/music-and-audio/SKILL.md",
+      "description": "Songwriting craft, AI music generation...",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "spotify",
       "category": "media",
       "frontmatter_name": "spotify",
+      "rel": "media/spotify/SKILL.md",
       "description": "Spotify: play, search, queue, manage playlists and devices.",
       "platforms": [
         "linux",
@@ -1408,30 +1391,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "youtube-content",
-      "category": "media",
-      "frontmatter_name": "youtube-content",
-      "description": "YouTube transcripts to summaries, threads, blogs.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "evaluating-llms-harness",
       "category": "mlops/evaluation",
       "frontmatter_name": "evaluating-llms-harness",
+      "rel": "mlops/evaluation/evaluating-llms-harness/SKILL.md",
       "description": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.).",
       "platforms": [
         "linux",
@@ -1441,13 +1410,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "weights-and-biases",
       "category": "mlops/evaluation",
       "frontmatter_name": "weights-and-biases",
+      "rel": "mlops/evaluation/weights-and-biases/SKILL.md",
       "description": "W&B: log ML experiments, sweeps, model registry, dashboards.",
       "platforms": [
         "linux",
@@ -1458,13 +1430,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "huggingface-hub",
       "category": "mlops",
       "frontmatter_name": "huggingface-hub",
+      "rel": "mlops/huggingface-hub/SKILL.md",
       "description": "HuggingFace hf CLI: search/download/upload models, datasets.",
       "platforms": [
         "linux",
@@ -1475,13 +1450,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "llama-cpp",
       "category": "mlops/inference",
       "frontmatter_name": "llama-cpp",
+      "rel": "mlops/inference/llama-cpp/SKILL.md",
       "description": "llama.cpp local GGUF inference + HF Hub model discovery.",
       "platforms": [
         "linux",
@@ -1492,13 +1470,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "obliteratus",
       "category": "mlops/inference",
       "frontmatter_name": "obliteratus",
+      "rel": "mlops/inference/obliteratus/SKILL.md",
       "description": "OBLITERATUS: abliterate LLM refusals (diff-in-means).",
       "platforms": [
         "linux",
@@ -1508,13 +1489,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "serving-llms-vllm",
       "category": "mlops/inference",
       "frontmatter_name": "serving-llms-vllm",
+      "rel": "mlops/inference/serving-llms-vllm/SKILL.md",
       "description": "vLLM: high-throughput LLM serving, OpenAI API, quantization.",
       "platforms": [
         "linux",
@@ -1524,13 +1508,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "audiocraft",
       "category": "mlops/models",
       "frontmatter_name": "audiocraft-audio-generation",
+      "rel": "mlops/models/audiocraft/SKILL.md",
       "description": "AudioCraft: MusicGen text-to-music, AudioGen text-to-sound.",
       "platforms": [
         "linux",
@@ -1540,13 +1527,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "segment-anything",
       "category": "mlops/models",
       "frontmatter_name": "segment-anything-model",
+      "rel": "mlops/models/segment-anything/SKILL.md",
       "description": "SAM: zero-shot image segmentation via points, boxes, masks.",
       "platforms": [
         "linux",
@@ -1557,13 +1547,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "dspy",
       "category": "mlops/research",
       "frontmatter_name": "dspy",
+      "rel": "mlops/research/dspy/SKILL.md",
       "description": "DSPy: declarative LM programs, auto-optimize prompts, RAG.",
       "platforms": [
         "linux",
@@ -1574,13 +1567,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "obsidian",
       "category": "note-taking",
       "frontmatter_name": "obsidian",
+      "rel": "note-taking/obsidian/SKILL.md",
       "description": "Read, search, create, and edit notes in the Obsidian vault.",
       "platforms": [
         "linux",
@@ -1591,30 +1587,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "airtable",
-      "category": "productivity",
-      "frontmatter_name": "airtable",
-      "description": "Airtable REST API via curl. Records CRUD, filters, upserts.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "box",
       "category": "productivity",
       "frontmatter_name": "box",
+      "rel": "productivity/box/SKILL.md",
       "description": "Box manages cloud files, sharing, search, and metadata.",
       "platforms": [
         "linux",
@@ -1625,13 +1607,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "document-to-action-items",
       "category": "productivity",
       "frontmatter_name": "document-to-action-items",
+      "rel": "productivity/document-to-action-items/SKILL.md",
       "description": "Extract cited obligations, deadlines, tasks from documents.",
       "platforms": [
         "linux",
@@ -1642,13 +1627,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "docx",
       "category": "productivity",
       "frontmatter_name": "docx",
+      "rel": "productivity/docx/SKILL.md",
       "description": "Create, read, edit, template, and review Word .docx files.",
       "platforms": [
         "linux",
@@ -1659,30 +1647,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "google-workspace",
-      "category": "productivity",
-      "frontmatter_name": "google-workspace",
-      "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "linear",
       "category": "productivity",
       "frontmatter_name": "linear",
+      "rel": "productivity/linear/SKILL.md",
       "description": "Linear: manage issues, projects, teams via GraphQL + curl.",
       "platforms": [
         "linux",
@@ -1693,32 +1667,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "maps",
-      "category": "productivity",
-      "frontmatter_name": "maps",
-      "description": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [
-          "terminal"
-        ],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "meeting-action-items",
       "category": "productivity",
       "frontmatter_name": "meeting-action-items",
+      "rel": "productivity/meeting-action-items/SKILL.md",
       "description": "Turn meeting notes into cited decisions, owners, tickets.",
       "platforms": [
         "linux",
@@ -1729,13 +1687,36 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
+    },
+    {
+      "skill_name": "microsoft-office",
+      "category": "productivity",
+      "frontmatter_name": "microsoft-office",
+      "rel": "productivity/microsoft-office/SKILL.md",
+      "description": "Create, read, and edit Word, PowerPoint, and Excel files.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "nano-pdf",
       "category": "productivity",
       "frontmatter_name": "nano-pdf",
+      "rel": "productivity/nano-pdf/SKILL.md",
       "description": "Edit text in existing PDFs via natural-language prompts.",
       "platforms": [
         "linux",
@@ -1746,30 +1727,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "notion",
-      "category": "productivity",
-      "frontmatter_name": "notion",
-      "description": "Notion API + ntn CLI: pages, databases, markdown, Workers.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "ocr-and-documents",
       "category": "productivity",
       "frontmatter_name": "ocr-and-documents",
+      "rel": "productivity/ocr-and-documents/SKILL.md",
       "description": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
       "platforms": [
         "linux",
@@ -1780,14 +1747,17 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "pdf",
       "category": "productivity",
       "frontmatter_name": "pdf",
-      "description": "Create, read, merge, fill, and secure PDF files.",
+      "rel": "productivity/pdf/SKILL.md",
+      "description": "PDF files: create, read, merge, fill, OCR, edit text.",
       "platforms": [
         "linux",
         "macos",
@@ -1797,13 +1767,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "petdex",
       "category": "productivity",
       "frontmatter_name": "petdex",
+      "rel": "productivity/petdex/SKILL.md",
       "description": "Install and select animated petdex mascots for Hermes.",
       "platforms": [
         "linux",
@@ -1814,30 +1787,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "powerpoint",
-      "category": "productivity",
-      "frontmatter_name": "powerpoint",
-      "description": "Create, read, edit .pptx decks with python-pptx.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "product-price-monitor",
       "category": "productivity",
       "frontmatter_name": "product-price-monitor",
+      "rel": "productivity/product-price-monitor/SKILL.md",
       "description": "Watch product, flight, or listing prices; alert on target.",
       "platforms": [
         "linux",
@@ -1848,13 +1807,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "session-librarian",
       "category": "productivity",
       "frontmatter_name": "session-librarian",
+      "rel": "productivity/session-librarian/SKILL.md",
       "description": "Organize sessions by prompt: find, rename, archive, prune.",
       "platforms": [
         "linux",
@@ -1865,14 +1827,17 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
-      "skill_name": "teams-meeting-pipeline",
+      "skill_name": "tender-response-drafting",
       "category": "productivity",
-      "frontmatter_name": "teams-meeting-pipeline",
-      "description": "Teams meeting summaries, job replay, Graph subscriptions.",
+      "frontmatter_name": "tender-response-drafting",
+      "rel": "productivity/tender-response-drafting/SKILL.md",
+      "description": "Draft Chinese tender responses — 技术标、施工组织设计、服务方案。",
       "platforms": [
         "linux",
         "macos",
@@ -1882,26 +1847,32 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "tui-widgets",
       "category": "productivity",
       "frontmatter_name": "tui-widgets",
+      "rel": "productivity/tui-widgets/SKILL.md",
       "description": "Author live widget apps for the Hermes TUI dock.",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "weekly-review-planning",
       "category": "productivity",
       "frontmatter_name": "weekly-review-planning",
+      "rel": "productivity/weekly-review-planning/SKILL.md",
       "description": "Weekly reset: commitments, stalled work, next-week plan.",
       "platforms": [
         "linux",
@@ -1912,13 +1883,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "xlsx",
       "category": "productivity",
       "frontmatter_name": "xlsx",
+      "rel": "productivity/xlsx/SKILL.md",
       "description": "Create, read, edit Excel .xlsx workbooks and CSVs.",
       "platforms": [
         "linux",
@@ -1929,13 +1903,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "godmode",
       "category": "red-teaming",
       "frontmatter_name": "godmode",
+      "rel": "red-teaming/godmode/SKILL.md",
       "description": "Jailbreak LLMs: Parseltongue, GODMODE, ULTRAPLINIAN.",
       "platforms": [
         "linux",
@@ -1946,47 +1923,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "arxiv",
-      "category": "research",
-      "frontmatter_name": "arxiv",
-      "description": "Search arXiv papers by keyword, author, category, or ID.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "blocked-page-recovery",
-      "category": "research",
-      "frontmatter_name": "blocked-page-recovery",
-      "description": "Recover blocked/paywalled/WAF'd pages via fallbacks.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "blogwatcher",
       "category": "research",
       "frontmatter_name": "blogwatcher",
+      "rel": "research/blogwatcher/SKILL.md",
       "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool.",
       "platforms": [
         "linux",
@@ -1997,13 +1943,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "competitor-news-monitor",
       "category": "research",
       "frontmatter_name": "competitor-news-monitor",
+      "rel": "research/competitor-news-monitor/SKILL.md",
       "description": "Watch named companies for material news; cited digests.",
       "platforms": [
         "linux",
@@ -2014,13 +1963,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "grounded-citations",
       "category": "research",
       "frontmatter_name": "grounded-citations",
+      "rel": "research/grounded-citations/SKILL.md",
       "description": "Ground answers and documents in cited, verifiable sources.",
       "platforms": [
         "linux",
@@ -2031,30 +1983,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "llm-wiki",
-      "category": "research",
-      "frontmatter_name": "llm-wiki",
-      "description": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "polymarket",
       "category": "research",
       "frontmatter_name": "polymarket",
+      "rel": "research/polymarket/SKILL.md",
       "description": "Query Polymarket: markets, prices, orderbooks, history.",
       "platforms": [
         "linux",
@@ -2065,13 +2003,16 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "research-paper-writing",
       "category": "research",
       "frontmatter_name": "research-paper-writing",
+      "rel": "research/research-paper-writing/SKILL.md",
       "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit.",
       "platforms": [
         "linux",
@@ -2084,13 +2025,16 @@
           "files"
         ],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "openhue",
       "category": "smart-home",
       "frontmatter_name": "openhue",
+      "rel": "smart-home/openhue/SKILL.md",
       "description": "Control Philips Hue lights, scenes, rooms via OpenHue CLI.",
       "platforms": [
         "linux",
@@ -2101,56 +2045,49 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "xurl",
-      "category": "social-media",
-      "frontmatter_name": "xurl",
-      "description": "X/Twitter via xurl CLI: raw post search, posting, DM, media.",
-      "platforms": [
-        "linux",
-        "macos"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "code-quality",
       "category": "software-development",
       "frontmatter_name": "code-quality",
-      "description": "TDD (test-driven development) methodology and pre-commit ...",
+      "rel": "software-development/code-quality/SKILL.md",
+      "description": "TDD (test-driven development) methodology and pre-commit...",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "debugging",
       "category": "software-development",
       "frontmatter_name": "debugging",
-      "description": "4-phase root cause debugging methodology + Python/Node.js...",
+      "rel": "software-development/debugging/SKILL.md",
+      "description": "4-phase root cause debugging methodology +...",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
-      "skill_name": "dogfood",
+      "skill_name": "github",
       "category": "software-development",
-      "frontmatter_name": "dogfood",
-      "description": "Exploratory QA of web apps: find bugs, evidence, reports.",
+      "frontmatter_name": "github",
+      "rel": "software-development/github/SKILL.md",
+      "description": "GitHub via gh CLI: PRs, issues, reviews, repos, auth.",
       "platforms": [
         "linux",
         "macos",
@@ -2160,43 +2097,32 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "hermes-agent-skill-authoring",
-      "category": "software-development",
-      "frontmatter_name": "hermes-agent-skill-authoring",
-      "description": "Author in-repo SKILL.md files: frontmatter and structure.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "hermes-s6-container-supervision",
       "category": "software-development",
       "frontmatter_name": "hermes-s6-container-supervision",
-      "description": "Modify, debug, or extend the s6-overlay supervision tree ...",
+      "rel": "software-development/hermes-s6-container-supervision/SKILL.md",
+      "description": "Modify, debug, or extend the s6-overlay supervision tree...",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "inspecting-hermes-desktop-dom",
       "category": "software-development",
       "frontmatter_name": "inspecting-hermes-desktop-dom",
+      "rel": "software-development/inspecting-hermes-desktop-dom/SKILL.md",
       "description": "Read the live Hermes desktop DOM/CSS over CDP.",
       "platforms": [
         "linux",
@@ -2207,43 +2133,32 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "planning-and-spiking",
       "category": "software-development",
       "frontmatter_name": "planning-and-spiking",
-      "description": "Write implementation plans, run spikes/experiments, produ...",
+      "rel": "software-development/planning-and-spiking/SKILL.md",
+      "description": "Write implementation plans, run spikes/experiments...",
       "platforms": [],
       "conditions": {
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
-    },
-    {
-      "skill_name": "simplify-code",
-      "category": "software-development",
-      "frontmatter_name": "simplify-code",
-      "description": "Parallel 4-agent cleanup of recent code changes.",
-      "platforms": [
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "conditions": {
-        "fallback_for_toolsets": [],
-        "requires_toolsets": [],
-        "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "subagent-driven-development",
       "category": "software-development",
       "frontmatter_name": "subagent-driven-development",
+      "rel": "software-development/subagent-driven-development/SKILL.md",
       "description": "Execute plans via delegate_task subagents (2-stage review).",
       "platforms": [
         "linux",
@@ -2254,13 +2169,36 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
+    },
+    {
+      "skill_name": "blocked-page-recovery",
+      "category": "web",
+      "frontmatter_name": "blocked-page-recovery",
+      "rel": "web/blocked-page-recovery/SKILL.md",
+      "description": "Use when a fetch fails: 403/429, paywall, WAF, bot wall.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     },
     {
       "skill_name": "yuanbao",
       "category": "yuanbao",
       "frontmatter_name": "yuanbao",
+      "rel": "yuanbao/SKILL.md",
       "description": "Yuanbao (元宝) groups: @mention users, query info/members.",
       "platforms": [
         "linux",
@@ -2271,34 +2209,10 @@
         "fallback_for_toolsets": [],
         "requires_toolsets": [],
         "fallback_for_tools": [],
-        "requires_tools": []
-      }
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
     }
-  ],
-  "category_descriptions": {
-    "autonomous-ai-agents": "Skills for spawning and orchestrating autonomous AI coding agents and multi-agent workflows — running independent agent processes, delegating tasks, and coordinating parallel workstreams.",
-    "creative": "Creative content generation — ASCII art, hand-drawn style diagrams, and visual design tools.",
-    "data-science": "Skills for data science workflows — interactive exploration, Jupyter notebooks, data analysis, and visualization.",
-    "diagramming": "Diagram creation skills for generating visual diagrams, flowcharts, architecture diagrams, and illustrations using tools like Excalidraw.",
-    "domain": "Passive domain reconnaissance using Python stdlib. Use this skill for subdomain discovery, SSL certificate inspection, WHOIS lookups, DNS records, domain availability checks, and bulk multi-domain analysis. No API keys required. Triggers on requests like \"find subdomains\", \"check ssl cert\", \"whois lookup\", \"is this domain available\", \"bulk check these domains\".",
-    "email": "Skills for sending, receiving, searching, and managing email from the terminal.",
-    "gaming": "Skills for setting up, configuring, and managing game servers, modpacks, and gaming-related infrastructure.",
-    "gifs": "Skills for searching, downloading, and working with GIFs and short-form animated media.",
-    "github": "GitHub workflow skills for managing repositories, pull requests, code reviews, issues, and CI/CD pipelines using the gh CLI and git via terminal.",
-    "mcp": "Skills for working with MCP (Model Context Protocol) servers, tools, and integrations. Documents the built-in native MCP client — configure servers in config.yaml for automatic tool discovery.",
-    "media": "Skills for working with media content — YouTube transcripts, GIF search, music generation, and audio visualization.",
-    "mlops": "Knowledge and Tools for Machine Learning Operations - tools and frameworks for training, fine-tuning, deploying, and optimizing ML/AI models",
-    "mlops/evaluation": "Model evaluation benchmarks, experiment tracking, data curation, tokenizers, and interpretability tools.",
-    "mlops/inference": "Model serving, quantization (GGUF/GPTQ), structured output, inference optimization, and model surgery tools for deploying and running LLMs.",
-    "mlops/models": "Specific model architectures and tools — image segmentation (Segment Anything / SAM) and audio generation (AudioCraft / MusicGen). Additional model skills (CLIP, Stable Diffusion, Whisper, LLaVA) are available as optional skills.",
-    "mlops/research": "ML research frameworks for building and optimizing AI systems with declarative programming.",
-    "mlops/training": "Fine-tuning, RLHF/DPO/GRPO training, distributed training frameworks, and optimization tools for training LLMs and other models.",
-    "mlops/vector-databases": "Vector similarity search and embedding databases for RAG, semantic search, and AI application backends.",
-    "note-taking": "Note taking skills, to save information, assist with research, and collab on multi-session planning and information sharing.",
-    "productivity": "Skills for document creation, presentations, spreadsheets, and other productivity workflows.",
-    "productivity/ocr-and-documents": "Skills for extracting text from PDFs, scanned documents, images, and other file formats using OCR and document parsing tools.",
-    "research": "Skills for academic research, paper discovery, literature review, domain reconnaissance, market data, content monitoring, and scientific knowledge retrieval.",
-    "smart-home": "Skills for controlling smart home devices — lights, switches, sensors, and home automation systems.",
-    "social-media": "Skills for interacting with social platforms and social-media workflows — posting, reading, monitoring, and account operations."
-  }
+  ]
 }

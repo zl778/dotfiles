@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "kind": "sync",
+  "update_id": null,
+  "started_at": "2026-12-08T20:34:28.984867+00:00",
+  "steps": [],
+  "venv_rebuild": {
+    "ok": true,
+    "reason": ""
+  },
+  "feature_list": [
+    "computer-use",
+    "telegram"
+  ],
+  "platform": null,
+  "outcome": "ok",
+  "warnings": [],
+  "refusal": null,
+  "exit_code": 0,
+  "finished_at": "2026-12-08T20:34:37.453032+00:00"
+}

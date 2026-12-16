@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "feature_list": null,
+  "finished_at": "2026-12-07T20:43:03.965247+00:00",
+  "kind": "plugin-check",
+  "outcome": "updates-available",
+  "platform": null,
+  "plugin_checks": [
+    {
+      "class": "catalog",
+      "current": "ba30cb0cf86c52bdb5cde98974bc062e97966529",
+      "latest": "f814c83d070944b376f16b20379867d64cef3d4b",
+      "min_hermes": ">=0.21.5",
+      "name": "homeassistant",
+      "needs_fixing": null,
+      "reason": "",
+      "update_available": true
+    }
+  ],
+  "refusal": null,
+  "schema": 1,
+  "started_at": "2026-12-07T20:43:03.965224+00:00",
+  "steps": [],
+  "update_id": null,
+  "venv_rebuild": null,
+  "warnings": []
+}

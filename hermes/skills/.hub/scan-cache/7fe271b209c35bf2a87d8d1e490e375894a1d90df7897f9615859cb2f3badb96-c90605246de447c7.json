@@ -1,0 +1,13 @@
+{
+  "bundle_hash": "sha256:7fe271b209c35bf2a87d8d1e490e375894a1d90df7897f9615859cb2f3badb96",
+  "scanner_version": "skills-guard-v10",
+  "source": "official",
+  "source_url": "official/creative/creative-ideation",
+  "trust_level": "builtin",
+  "verdict": "safe",
+  "findings": [],
+  "rules": [],
+  "scanned_at": "2026-11-08T09:10:20.882527+00:00",
+  "summary": "creative-ideation: clean scan, no threats detected",
+  "fresh": true
+}

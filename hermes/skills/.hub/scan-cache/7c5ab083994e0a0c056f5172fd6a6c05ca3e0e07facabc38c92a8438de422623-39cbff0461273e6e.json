@@ -1,0 +1,13 @@
+{
+  "bundle_hash": "sha256:7c5ab083994e0a0c056f5172fd6a6c05ca3e0e07facabc38c92a8438de422623",
+  "scanner_version": "skills-guard-v10",
+  "source": "official",
+  "source_url": "official/gaming/pokemon-player",
+  "trust_level": "builtin",
+  "verdict": "safe",
+  "findings": [],
+  "rules": [],
+  "scanned_at": "2026-11-08T09:10:21.360837+00:00",
+  "summary": "pokemon-player: clean scan, no threats detected",
+  "fresh": true
+}

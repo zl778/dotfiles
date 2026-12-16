@@ -202,6 +202,27 @@ hermes profile export NAME  Export to tar.gz
 hermes profile import FILE  Import from archive
 ```
 
+### Profile launch and Gateway diagnosis
+
+A profile switch and a live-session switch are different operations. Use `hermes profile use NAME` to change the sticky profile for future processes, but start a new process with `hermes -p NAME` (or the profile alias) when the current session must actually load that profile's model, tools, skills, and memory. Verify the effective configuration with `hermes profile show NAME` and a quiet one-shot probe:
+
+```bash
+hermes profile show NAME
+hermes -p NAME chat -Q -q '只回复：启动正常'
+```
+
+If the probe reports `profile_parked` or says another profile still runs its own Gateway, diagnose Gateway ownership before changing model credentials:
+
+```bash
+hermes doctor
+hermes gateway status
+hermes gateway migrate --multiplex --dry-run
+```
+
+Choose one Gateway architecture: either one default Gateway owns the platform credentials and multiplexes the profiles, or each profile owns a distinct platform credential. Resolve duplicate Telegram/Weixin credentials before applying `hermes gateway migrate --multiplex`; the dry-run blockers are safety gates, not warnings to suppress, because one Bot token cannot be safely claimed by multiple Gateway processes. Do not force migration while blockers remain, since it can stop live Gateways and park adapters.
+
+A launcher such as `wukong` that only executes `hermes -p wukong` is not itself the failure boundary: if the wrapper starts and the probe reaches `profile_parked`, inspect profile/Gateway state; if it reaches model connection errors, inspect that profile's provider and auth. Read the profile's current `config.yaml` instead of relying on an older remembered model/provider assignment.
+
 ### Credential Pools
 
 ```
@@ -816,15 +837,27 @@ and logs — avoids shell-escaping backslashes in bash.
 3. In gateway: `/restart`. In CLI: exit and relaunch.
 
 ### Tool not available
-1. `hermes tools` — check if toolset is enabled for your platform
-2. Some tools need env vars (check `.env`)
-3. `/reset` after enabling tools
+1. Use `hermes tools list` for read-only inspection from a non-interactive terminal; open `hermes tools` directly in an interactive terminal (for example, a new cmux pane) when the user wants the configuration menu.
+2. Distinguish enabled for the listed profile/platform from usable: check `hermes doctor` for missing dependencies or credentials before changing toolset settings.
+3. Start a new session (`/reset`) after changing toolsets.
 
 ### Model/provider issues
 1. `hermes doctor` — check config and dependencies
 2. `hermes auth` — re-authenticate OAuth providers (or `hermes auth add <provider>`)
 3. Check `.env` has the right API key
 4. **Copilot 403**: `gh auth login` tokens do NOT work for Copilot API. You must use the Copilot-specific OAuth device code flow via `hermes model` → GitHub Copilot.
+5. **Provider times out though the switch "succeeded"**: Hermes's LLM transport takes proxy settings only from environment variables and deliberately ignores a desktop client's macOS *system* proxy — so `curl` (which honours the system proxy) works while Hermes dials direct and hits ConnectTimeout. A hung one-shot plus an empty `billing_provider` in `state.db` is this, not a bad model slug. Ladder and fix in `references/model-and-provider-switching.md` → "When the switch succeeds but the provider never answers".
+
+For the full switch procedure (back up → live model-catalog probe → `hermes config set` → one-shot + `state.db` verification → gateway reload → fallback check), see `references/model-and-provider-switching.md`. Two rules from it apply to every model change: the running session keeps its startup model until restarted, and `hermes gateway restart` is refused from inside the gateway process, so diagnose with `ps -o pid,ppid,command -p $$` / `launchctl list | grep -i hermes` before touching it.
+
+### Commands blocked in cloud-synced working directories
+A relative interpreter path (`./venv/bin/python`) is resolved against the
+current directory, so when cwd sits under iCloud Drive or `~/Library/CloudStorage`
+the lifecycle guard refuses to scan or exec it and the command fails before
+running — `cd <dir> && ./venv/bin/python` does not help, the resolved path is
+still on the synced volume. Use an absolute interpreter path and pass `workdir`
+explicitly. Generate and verify output in a scratch dir, copy the result out
+afterwards.
 
 ### Changes not taking effect
 - **Tools/skills:** `/reset` starts a new session with updated toolset
@@ -835,6 +868,27 @@ and logs — avoids shell-escaping backslashes in bash.
 1. `hermes skills list` — verify installed
 2. `hermes skills config` — check platform enablement
 3. Load explicitly: `/skill name` or `hermes -s name`
+
+### Gateway and state-database recovery
+Use a two-pass diagnostic before changing anything:
+```bash
+hermes doctor
+hermes status --all
+hermes gateway status
+hermes cron doctor
+hermes gateway migrate --multiplex --dry-run
+```
+Treat duplicate Telegram/Weixin credentials across profiles as an architecture decision, not a warning to suppress: first decide whether each profile gets its own bot or whether one default gateway owns the credential and routes chats; only then edit profile-scoped credentials and apply migration. Never force multiplex migration while its dry run reports credential blockers.
+
+If Doctor reports FTS5 corruption or another database repair finding, do not use `hermes doctor --fix` as a shortcut against a live Gateway. Stop every process that can open the affected profile database before performing the repair. Follow the guarded repair path, which backs up and promotes the repaired database:
+```bash
+hermes gateway stop
+HERMES_HOME="$HOME/.hermes" hermes sessions repair --check-only
+HERMES_HOME="$HOME/.hermes" hermes sessions repair
+HERMES_HOME="$HOME/.hermes" hermes sessions repair --check-only
+hermes gateway start
+```
+Verify canonical `sessions`/`messages` counts did not decrease and that the FTS stale marker is gone before restarting. If the current agent runs inside the gateway, perform lifecycle operations from an external shell or supervisor, because self-stopping a gateway can terminate the invoking command before repair completes.
 
 ### Gateway issues
 Check logs first:
@@ -1031,5 +1085,7 @@ Types: `fix:`, `feat:`, `refactor:`, `docs:`, `chore:`
 
 ## Support Files
 
+- `references/model-and-provider-switching.md` — switch model/provider, verify the effective model from `state.db`, reload a gateway that hosts your own session, diagnose the "switch succeeded but the provider never answers" proxy-mismatch case
+- `scripts/probe-codex-endpoint.py` — one-shot probe of the Codex/ChatGPT OAuth route: token expiry, proxy actually in effect, and a real streaming `/responses` call, without starting an agent
 - `references/debugging-tui-slash-commands.md` — debugging TUI slash commands (Python registry → gateway → Ink frontend)
 - `references/s6-container-supervision.md` — s6-overlay supervision tree in the Docker image

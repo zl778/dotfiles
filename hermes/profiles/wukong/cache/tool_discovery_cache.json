@@ -1,52 +1,147 @@
 {
 "/Users/liangzhu/.hermes/hermes-agent/tools/annotate_preview_tool.py": [
-1790798698256240535,
-4115,
+1796139982206716913,
+3948,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/ansi_strip.py": [
-1788898436090962169,
-4341,
+1794341254275616909,
+5666,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval.py": [
-1792873305978014995,
-66992,
+1796139982207000073,
+82674,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_ansi_c.py": [
+1796139982207064279,
+5672,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_applescript.py": [
+1796139982207126945,
+16619,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_config_set.py": [
+1796139982207181110,
+2372,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_context.py": [
-1792612856666516670,
-18508,
+1796139982207278441,
+20132,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_detection.py": [
-1791403253226258624,
-92862,
+1796139982207587725,
+125551,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_env_split.py": [
+1796139982207644598,
+3883,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_fetch_exec.py": [
+1796139982207702388,
+13266,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_floors.py": [
-1790501255414855120,
-9684,
+1796139982207816427,
+12342,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_gateway_wait.py": [
-1792612856666689216,
-13748,
+1796139982207927716,
+17386,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_git_options.py": [
+1796139982207988089,
+3937,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_grep_spans.py": [
+1796139982208041421,
+4058,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_hermes_store.py": [
+1796139982208095462,
+1902,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_home_fold.py": [
+1796139982208157835,
+10860,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_human_wait.py": [
-1791489686558242239,
-8491,
+1796139982208262207,
+7507,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_notify_lease.py": [
+1796139982208326498,
+4609,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_parser_budget.py": [
+1796139982208392496,
+13045,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_pipe_launchers.py": [
+1796139982208445369,
+1842,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_prompt.py": [
-1792612856666853262,
-19398,
+1793650365869683442,
+20325,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_provenance.py": [
+1794062037248661242,
+2264,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_quoted_newlines.py": [
+1796139982208495618,
+2313,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_shell_tokens.py": [
+1796139982208550575,
+3641,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_smart.py": [
-1792094516386010594,
-8785,
+1796139982208660239,
+12641,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_variation_selectors.py": [
+1796139982208727654,
+1239,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_windows_hardline.py": [
+1796139982208797277,
+6406,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_wmic.py": [
+1796139982208849026,
+3737,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/approval_wrappers.py": [
+1796139982208923191,
+20876,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/approval_yolo.py": [
@@ -59,9 +154,14 @@ false
 10105,
 false
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/arg_validation.py": [
+1796139982209183851,
+7785,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/async_delegation.py": [
-1792612856667264023,
-75387,
+1796139982209331722,
+80629,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/async_delegation_recovery_hints.py": [
@@ -70,8 +170,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/async_delegation_worker.py": [
-1792612856667345108,
-3546,
+1796139982209532592,
+3659,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/audio_container.py": [
@@ -84,74 +184,119 @@ false
 3952,
 false
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/blueprints.py": [
-1791576071697039368,
-9268,
+"/Users/liangzhu/.hermes/hermes-agent/tools/bot_delivery_status.py": [
+1796139982209588757,
+9028,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/bot_failure_reasons.py": [
-1792612856668386720,
-7395,
+1796139982211361879,
+7313,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/bot_live_delivery.py": [
-1792612856668720271,
-23733,
+1796139982211449919,
+19575,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/bot_mode_dm.py": [
-1792612856668950569,
-50211,
+1796139982211591332,
+59464,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/bot_mode_dm_chain.py": [
+1794062037249394405,
+5727,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/bot_mode_dm_coordination.py": [
+1794062037249490821,
+13081,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/bot_mode_dm_outcome.py": [
+1794062037249568904,
+2502,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/bot_mode_probe.py": [
-1792612856669172491,
-22474,
+1794062037249780194,
+24723,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/bot_relay.py": [
-1792612856669583336,
-36085,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_camofox.py": [
-1792612856669752590,
-28528,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_camofox_state.py": [
-1791489686560688914,
-1139,
+1796139982211853201,
+35624,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_cdp_tool.py": [
-1792612856669928012,
-22933,
+1796139982211977739,
+28207,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_dialog_tool.py": [
-1791489686561065547,
-4560,
+1793650365873585761,
+4221,
 true
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_extension_router.py": [
-1791489686561223050,
-6355,
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_harness_dirs.py": [
+1796139982212063570,
+9746,
 false
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_harness_dirs.py": [
-1792612856670033140,
-6013,
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_launcher.py": [
+1796139982212320064,
+55928,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_launcher_holders.py": [
+1793650365874003030,
+9306,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_lightpanda.py": [
-1792612856670232978,
-13525,
+1796139982212419561,
+15640,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_real_profile_logins.py": [
+1794341254276589703,
+18554,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_session.py": [
+1794341254276813735,
+21158,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_session_cdp.py": [
+1793650365874500144,
+7684,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_session_cloud.py": [
+1793650365874591529,
+12894,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_session_lifecycle.py": [
+1793650365874679872,
+15912,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_session_real_profile.py": [
+1793650365874771465,
+8256,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_session_sandbox.py": [
+1793650365874861974,
+14179,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_supervisor.py": [
-1792612856670412525,
-29008,
+1796139982212524600,
+35380,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_supervisor_capture.py": [
@@ -165,103 +310,53 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_supervisor_frames.py": [
-1791489686562129402,
-8335,
+1796139982212610723,
+8650,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool.py": [
-1792612856670631864,
-68463,
-true
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_cdp.py": [
-1792612856670812619,
-9099,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_cloud.py": [
-1792612856670964706,
-13076,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_eval_policy.py": [
-1791489686562657829,
-8744,
+1793650365875186067,
+577,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_install.py": [
-1790501255422051202,
-7665,
+1793650365875344969,
+487,
 false
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_lifecycle.py": [
-1792612856671142503,
-36487,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_lightpanda_fallback.py": [
-1791489686563011253,
-10417,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_origin.py": [
-1788898436096812344,
-2913,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_real_profile.py": [
-1792612856671355717,
-18628,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_session.py": [
-1792612856671660517,
-52404,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_snapshot.py": [
-1792612856671864523,
-5761,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/browser_tool_vision.py": [
-1791489686563859145,
-7245,
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_url_policy.py": [
+1793650365875450265,
+9859,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_use_cli.py": [
-1792612856672056694,
-53332,
+1796139982212748428,
+56427,
 true
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_use_shot.py": [
+1793650365875957209,
+8427,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_vault_context.py": [
+1793650365876032683,
+3371,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/browser_vault_preview.py": [
+1794341254276929981,
+4991,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/browser_vault_tool.py": [
-1792008080497167046,
-34278,
+1796139982212940131,
+73126,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/budget_config.py": [
 1791489686564435240,
 5663,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/checkpoint_maintenance.py": [
-1791835288395294759,
-25172,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/checkpoint_manager.py": [
-1791835288395724886,
-69210,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/checkpoint_manager_profile_rename.py": [
-1791489686564934625,
-5602,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/checkpoint_pruning.py": [
-1790501255425461765,
-5949,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/clarify_batch.py": [
@@ -270,83 +365,73 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/clarify_gateway.py": [
-1792612856672290617,
-14170,
+1796139982213171459,
+13842,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/clarify_tool.py": [
-1791489686565253673,
-9776,
+1796139982213401661,
+11037,
 true
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/close_preview_tool.py": [
-1790626066049194683,
-724,
-false
-],
 "/Users/liangzhu/.hermes/hermes-agent/tools/close_terminal_tool.py": [
-1788898436098763889,
-2056,
+1796139982213485951,
+2072,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/code_execution_env.py": [
-1792612856672448205,
-16386,
+1796139982213584615,
+16407,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/code_execution_lifecycle.py": [
+1796139982213655780,
+8422,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/code_execution_rpc.py": [
-1792873305978762309,
-12209,
+1796139982213753278,
+12615,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/code_execution_tool.py": [
-1791835288396539265,
-50769,
+1796139982213900774,
+50968,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/code_kernel.py": [
-1791576071700843241,
-41233,
+1796139982214164017,
+51203,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/code_kernel_remote.py": [
-1791576071701031204,
-20623,
+1796139982214293056,
+22738,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/computer_use/tool.py": [
-1792612856672994928,
-64612,
+1796139982215085036,
+61687,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/computer_use_tool.py": [
-1791576071701820012,
-1104,
+1796139982215162575,
+914,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/connectors/tool.py": [
-1792008080500844034,
-9362,
+1796139982215901724,
+8794,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/credential_files.py": [
-1792873305979902114,
-20074,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/cronjob_job_args.py": [
-1791576071703191416,
-26715,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/cronjob_prompt_scan.py": [
-1788898436102622062,
-7861,
+1796139982216000388,
+22419,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/cronjob_tools.py": [
-1791576071703788137,
-62779,
+1796139982216163467,
+68980,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/daemon_pool.py": [
@@ -360,43 +445,68 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool.py": [
-1792873305980180273,
-51330,
+1796139982216411044,
+59673,
 true
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_auto_resume.py": [
+1796139982216613664,
+34979,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_child_run.py": [
-1792873305980389934,
-66862,
+1796139982216780451,
+74663,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_config.py": [
-1792873305980565722,
-36805,
+1796139982216999446,
+41975,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_continue.py": [
+1796139982217069027,
+14795,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_dispatch.py": [
-1792873305980725468,
-29290,
+1796139982217180483,
+33409,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_prefix_gate.py": [
+1796139982217374728,
+3800,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_progress.py": [
-1792612856675161279,
-24085,
+1796139982217479184,
+25564,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_registry.py": [
-1791489686572059978,
-15610,
+1796139982217586764,
+19193,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_results.py": [
-1792612856675337325,
-23430,
+1796139982217714636,
+23623,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_resumable.py": [
+1796139982217825717,
+44000,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_routes.py": [
-1792873305980813799,
-19953,
+1796139982218070502,
+20348,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_sessions.py": [
+1796139982218155542,
+4598,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_tasks.py": [
@@ -405,8 +515,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_toolsets.py": [
-1792008080501506115,
-5882,
+1796139982218237248,
+5969,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegate_tool_tuning.py": [
@@ -420,8 +530,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegation_output_schema.py": [
-1791489686572946413,
-5346,
+1796139982218320246,
+5443,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/delegation_redaction.py": [
@@ -430,28 +540,28 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/desktop_ui.py": [
-1791489686573085957,
-3712,
+1796139982218415660,
+3583,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/discord_tool.py": [
-1791489686573266044,
-30877,
+1796139982218637155,
+32203,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/drive_preview_tool.py": [
-1790798698258442001,
-7191,
+1794341254280874863,
+7289,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/env_passthrough.py": [
-1791317157803303849,
-9589,
+1796139982218732194,
+9982,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/env_probe.py": [
-1792873305981336452,
-11049,
+1796139982218816025,
+10928,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/escape_drift_autocorrect.py": [
@@ -460,38 +570,38 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/fal_common.py": [
-1792612856678316447,
-12050,
+1796139982221645162,
+13743,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/feishu_doc_tool.py": [
-1791489686574656572,
-2621,
+1796139982221719119,
+2605,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/feishu_drive_tool.py": [
-1791489686574800950,
-7709,
+1796139982221799200,
+7693,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/feishu_lark.py": [
-1788898436110816148,
-3248,
+1796139982221892406,
+3415,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_operations.py": [
-1792612856678588955,
-94063,
+1796139982222067818,
+95664,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_operations_common.py": [
-1791489686575327544,
-12258,
+1796139982222178315,
+18636,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_operations_lint.py": [
-1792612856678762126,
-20695,
+1796139982222285854,
+20543,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_operations_native.py": [
@@ -500,43 +610,43 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_operations_search.py": [
-1792094516386918388,
-60382,
+1796139982222459767,
+79842,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_state.py": [
-1791576071707210544,
-10383,
+1796139982223822816,
+10558,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_tools.py": [
-1792612856679126219,
-73551,
+1796139982223998270,
+81471,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_tools_paths.py": [
-1792873305984049383,
-16721,
+1796139982224104392,
+19981,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_tools_read_tracking.py": [
-1791576071707663221,
-19453,
+1796139982224339719,
+23495,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/file_tools_write_guards.py": [
-1792612856679614232,
-33204,
+1796139982224461716,
+34759,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/focus_pane_tool.py": [
-1790626066061749167,
-1678,
+1793650365884213438,
+1632,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/fuzzy_match.py": [
-1792008080502190863,
-34529,
+1794062037251804933,
+40051,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/hook_output_spill.py": [
@@ -544,14 +654,19 @@ false
 4894,
 false
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/hosted_tool_policy.py": [
+1796139982224530215,
+8173,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/human_input_hooks.py": [
-1791230465998449592,
-3082,
+1793650365884488173,
+3106,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/image_generation_catalog.py": [
-1791489686576633612,
-19998,
+1796139982224750001,
+21369,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/image_generation_managed.py": [
@@ -560,13 +675,13 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/image_generation_tool.py": [
-1792873305984310585,
-48813,
+1796139982224947121,
+52628,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/image_source.py": [
-1791489686577107205,
-14712,
+1796139982225200323,
+19117,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/interpreter_shutdown.py": [
@@ -575,18 +690,18 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/interrupt.py": [
-1789849530382706461,
-5371,
+1796139982225407276,
+5127,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/kanban_tools.py": [
-1791057640613193182,
-67763,
+1796139982225775016,
+69360,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/kanban_tools_schemas.py": [
-1791403253226771713,
-24179,
+1793650365885004990,
+23807,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/kanban_toolset_context.py": [
@@ -595,13 +710,13 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/lazy_deps.py": [
-1790798698259995786,
-1261,
+1796139982225859264,
+1053,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/managed_gateway_auth.py": [
-1792008080502365487,
-2983,
+1796139982225931346,
+2840,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/managed_gateway_identity.py": [
@@ -615,23 +730,23 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_dashboard_oauth.py": [
-1791576071708751077,
-8988,
+1796139982226011886,
+8964,
 false
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/mcp_death_supervisor.py": [
-1788467628715187665,
-9341,
+"/Users/liangzhu/.hermes/hermes-agent/tools/mcp_elicitation_form.py": [
+1796139982226069468,
+14623,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_liveness.py": [
-1791057640613802931,
-8466,
+1796139982226147507,
+9735,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_oauth.py": [
-1792008080503058776,
-67845,
+1796139982226496165,
+68063,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_oauth_device.py": [
@@ -640,13 +755,13 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_oauth_manager.py": [
-1791576071709216754,
-27510,
+1793650365885554544,
+27959,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_oauth_provider.py": [
-1791576071709428175,
-34983,
+1796139982226605537,
+35457,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_schema_cache.py": [
@@ -655,23 +770,23 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_agent.py": [
-1792612856680367919,
-19326,
+1796139982227946670,
+28358,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_common.py": [
-1790626066064253314,
-6234,
+1796139982228177706,
+8136,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_config.py": [
-1792612856680560258,
-36592,
+1796139982228291120,
+40362,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_content.py": [
-1791489686578506317,
-17884,
+1794341254281855281,
+18241,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_costs.py": [
@@ -680,38 +795,38 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_discovery.py": [
-1792612856680914018,
-49650,
+1796139982228433741,
+50923,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_errors.py": [
-1791576071710309444,
-28793,
+1796139982228554947,
+29580,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_events.py": [
-1792873305984402791,
-24967,
+1796139982228661152,
+25243,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_handlers.py": [
-1792612856681134815,
-46130,
+1796139982228928770,
+62788,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_health.py": [
-1792612856681335029,
-16846,
+1796139982229036351,
+15006,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_lifecycle.py": [
-1791489686579262832,
-22724,
+1793650365886465012,
+22992,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_loop.py": [
-1791576071710520448,
-13300,
+1796139982229134890,
+11824,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_node_abi.py": [
@@ -720,18 +835,18 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_registration.py": [
-1792873305984575203,
-36946,
+1796139982229261345,
+37090,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_sampling.py": [
-1791576071710921665,
-18901,
+1796139982229497423,
+23438,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_schema.py": [
-1792873305984733907,
-15986,
+1796139982229593295,
+19025,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_scope.py": [
@@ -740,33 +855,23 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_server_run.py": [
-1792008080504008398,
-34743,
+1796139982229833539,
+37194,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/mcp_tool_transport.py": [
-1792873305985091774,
-46523,
+1796139982230092616,
+48307,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/memory_tool.py": [
-1792008080504206147,
-26389,
+1796139982230306569,
+26158,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/memory_tool_store.py": [
-1792008080504414563,
-41338,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/microsoft_graph_auth.py": [
-1791576071712014064,
-7434,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/microsoft_graph_client.py": [
-1790626066066762503,
-9990,
+1796139982230433732,
+44825,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/neutts_synth.py": [
@@ -779,34 +884,24 @@ false
 3269,
 false
 ],
-"/Users/liangzhu/.hermes/hermes-agent/tools/openrouter_client.py": [
-1790626066067476342,
-654,
-false
-],
 "/Users/liangzhu/.hermes/hermes-agent/tools/osv_check.py": [
 1791489686580961659,
 10593,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/patch_parser.py": [
-1792008080504608896,
-23856,
+1796139982230535105,
+27066,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/path_security.py": [
-1790626066067991014,
-1169,
+1796139982230616645,
+1159,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/plugin_guard.py": [
-1791835288403461341,
-20694,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/plugin_guard_context.py": [
-1791835288403762384,
-47668,
+1796139982230690976,
+1450,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/preview_tool.py": [
@@ -815,28 +910,43 @@ false
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry.py": [
-1792873305985495722,
-149812,
+1796139982230925762,
+148687,
 true
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_access.py": [
+1796139982230985219,
+2899,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_awaiting.py": [
-1792612856682988615,
-5489,
+1793650365888098597,
+5996,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_checkpoint.py": [
-1792612856683435586,
-8673,
+1796139982231064800,
+9934,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_env_log.py": [
-1791317157806064554,
-2094,
+1796139982231153964,
+5134,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_env_scope.py": [
+1796139982231213588,
+2426,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_handoff.py": [
+1796139982231362459,
+2896,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_notifications.py": [
-1792612856683635883,
-25886,
+1796139982231470373,
+30751,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_output_log.py": [
@@ -844,9 +954,19 @@ false
 5849,
 false
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_ownership.py": [
+1793650365888512825,
+5950,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_results.py": [
-1792612856683956642,
-4650,
+1796139982231564162,
+5295,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_stdin.py": [
+1793650365888584133,
+2736,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_termination.py": [
@@ -854,9 +974,14 @@ false
 8784,
 false
 ],
+"/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_wait.py": [
+1796139982231615203,
+1164,
+false
+],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_wait_policy.py": [
-1792612856684054728,
-9832,
+1796139982231815489,
+9948,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/process_registry_wsl.py": [
@@ -865,8 +990,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/project_tools.py": [
-1790281618371530409,
-8169,
+1796139982231903154,
+10269,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/pty_query_responder.py": [
@@ -875,8 +1000,8 @@ true
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/react_to_message_tool.py": [
-1792612856684314026,
-5604,
+1796139982231991610,
+5987,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/read_extract.py": [
@@ -885,8 +1010,8 @@ true
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/read_preview_tool.py": [
-1790798698260441754,
-1176,
+1794341254283346096,
+1261,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/read_terminal_tool.py": [
@@ -895,38 +1020,23 @@ false
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/read_window_tool.py": [
-1790626066071094499,
-1763,
+1793650365888943296,
+1735,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/schema_sanitizer.py": [
-1792008080504843895,
-22235,
+1796139982232332601,
+22257,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/self_repo_guard.py": [
-1791317157806442392,
-26222,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/send_message_senders.py": [
-1792612856684760622,
-25436,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/send_message_targets.py": [
-1792612856684986878,
-6619,
-false
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/send_message_tool.py": [
-1792612856685205092,
-41324,
+1796139982232454973,
+26152,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/session_search_tool.py": [
-1792612856685419389,
-44230,
+1796139982232640469,
+68456,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/set_theme_tool.py": [
@@ -935,13 +1045,13 @@ true
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/setup_beat_tool.py": [
-1792612856685606978,
-10864,
+1796139982232738050,
+11051,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/shell_heredoc.py": [
-1789849530390232128,
-9713,
+1796139982232859213,
+16480,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_ledger.py": [
@@ -950,8 +1060,13 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_linter.py": [
-1791489686583281747,
-11374,
+1796139982232968585,
+11719,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/skill_lock.py": [
+1796139982233175247,
+21897,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_manager_batch.py": [
@@ -960,13 +1075,18 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_manager_guards.py": [
-1791576071714491617,
-11883,
+1796139982233276536,
+14167,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/skill_manager_scan.py": [
+1796139982233341909,
+5306,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_manager_tool.py": [
-1792008080505283810,
-47255,
+1796139982233485447,
+49424,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_provenance.py": [
@@ -975,8 +1095,8 @@ true
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skill_usage.py": [
-1792612856685818067,
-37613,
+1796139982233610861,
+40005,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skillevaluator_scan.py": [
@@ -990,58 +1110,63 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_guard.py": [
-1791835288405945936,
-66759,
+1796139982233797190,
+75530,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/skills_guard_credentials.py": [
+1796139982233869021,
+6288,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub.py": [
-1792612856686096116,
-17322,
+1796139982234095849,
+21985,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_clawhub.py": [
-1791489686584930406,
-28092,
+1796139982234196721,
+28506,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_github.py": [
-1791662487293718839,
-33405,
+1796139982234309885,
+34010,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_install.py": [
-1791489686585371873,
-15990,
+1796139982234530629,
+18228,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_models.py": [
-1791576071715837146,
-15508,
+1796139982234736291,
+15502,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_official.py": [
-1791576071716078859,
-20074,
+1796139982234825122,
+20680,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_search.py": [
-1791489686585872342,
-12809,
+1796139982234917536,
+12786,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_skillssh.py": [
-1791489686586047929,
-18773,
+1796139982235006742,
+18706,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_hub_sources.py": [
-1791576071716454200,
-20841,
+1796139982235107698,
+21056,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_sync.py": [
-1792612856686328247,
-23296,
+1796139982235220987,
+23404,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_sync_bundled_ops.py": [
@@ -1055,18 +1180,18 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_tool.py": [
-1792612856686969682,
-41772,
+1796139982235457023,
+43697,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_tool_dedup.py": [
-1792612856687157562,
-2812,
+1796139982235547312,
+4485,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_tool_plugin.py": [
-1792612856687354900,
-8427,
+1793650365892142908,
+8561,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/skills_tool_setup.py": [
@@ -1075,18 +1200,18 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/slash_confirm.py": [
-1791489686587533875,
-3540,
+1796139982235736682,
+3856,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/spill_safety.py": [
-1792612856687871289,
-3113,
+1796139982235821222,
+4501,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/stt_lease.py": [
-1791489686587840548,
-6228,
+1796139982235905553,
+4763,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/subagent_worktree.py": [
@@ -1095,43 +1220,43 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_hints.py": [
-1791489686588412935,
-8396,
+1796139982236006176,
+9513,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_scope.py": [
-1792612856688269883,
-10386,
+1796139982236098382,
+15827,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool.py": [
-1792873305985986459,
-83450,
+1796139982236415874,
+94412,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_backends.py": [
-1792873305986157705,
-22029,
+1796139982236525871,
+23465,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_background.py": [
-1792612856688931443,
-15390,
+1796139982236619202,
+16543,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_config.py": [
-1792873305986328825,
-10251,
+1796139982236838821,
+13964,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_guards.py": [
-1792612856689536876,
-16679,
+1796139982237046108,
+33741,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_lifecycle.py": [
-1792873305986478238,
-12867,
+1796139982237365350,
+16928,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_macos_open.py": [
@@ -1140,38 +1265,43 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_result.py": [
-1791576071717725644,
-15024,
+1796139982237458097,
+15780,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_sudo.py": [
-1791230465999482672,
-23589,
+1796139982253477527,
+25636,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/terminal_tool_sudo_askpass.py": [
+1796139982253617149,
+19110,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/thread_context.py": [
-1789505017976118619,
-3381,
+1796139982253777603,
+5084,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/threat_patterns.py": [
-1791576071717964358,
-10616,
+1796139982255527101,
+18268,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tip_tool.py": [
-1788898436136179851,
-3222,
+1796139982255642223,
+3235,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/todo_tool.py": [
-1791489686589752295,
-15371,
+1796139982255794886,
+15912,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tool_backend_helpers.py": [
-1791489686589908840,
-14188,
+1796139982255930299,
+13469,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tool_labels.py": [
@@ -1190,23 +1320,23 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tool_result_storage.py": [
-1792612856689937887,
-24469,
+1796139982256091628,
+44463,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tool_search.py": [
-1792612856690150101,
-32263,
+1796139982256232875,
+32670,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tool_search_catalog.py": [
-1791576071718342158,
-15072,
+1793650365894853152,
+16078,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tool_search_validation.py": [
-1792612856690348981,
-13966,
+1796139982256365163,
+14151,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tour_presets.py": [
@@ -1215,8 +1345,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tour_tool.py": [
-1791317157808691340,
-7841,
+1796139982256491702,
+7596,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/transcription_audio.py": [
@@ -1235,13 +1365,13 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/transcription_command.py": [
-1791489686591679543,
-15808,
+1796139982256600199,
+15868,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/transcription_common.py": [
-1791576071718761708,
-6303,
+1796139982256712446,
+6048,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/transcription_local.py": [
@@ -1255,23 +1385,28 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/transcription_tools.py": [
-1791489686592402016,
-31959,
+1796139982256846942,
+32125,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/transcription_whisper_cpp.py": [
-1791230465999721422,
-3262,
+1796139982256971273,
+3375,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_command_provider.py": [
-1791835288407555944,
-17309,
+1796139982259008596,
+20635,
+false
+],
+"/Users/liangzhu/.hermes/hermes-agent/tools/tts_elevenlabs_voices.py": [
+1793650365895385171,
+7741,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_streaming.py": [
-1791576071719744813,
-25496,
+1796139982261342704,
+25486,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_text_normalize.py": [
@@ -1280,8 +1415,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool.py": [
-1791576071719950442,
-35266,
+1796139982261541116,
+36815,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_delivery.py": [
@@ -1290,8 +1425,8 @@ true
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_lifecycle.py": [
-1791489686593265450,
-10433,
+1796139982262575840,
+15337,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_local.py": [
@@ -1300,8 +1435,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_openai.py": [
-1791489686593584831,
-8479,
+1796139982262933247,
+11033,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_plugins.py": [
@@ -1310,28 +1445,28 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_providers.py": [
-1791489686593901755,
-31017,
+1796139982263184700,
+31007,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/tts_tool_speaker.py": [
-1791576071720136154,
-19336,
+1796139982263301822,
+19515,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/url_safety.py": [
-1790626066079138694,
-28619,
+1796139982263445526,
+34225,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/video_generation_tool.py": [
-1791489686594229261,
-17022,
+1796139982263569482,
+17995,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/vision_tools.py": [
-1792612856690573821,
-59118,
+1796139982263864849,
+59935,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/vision_tools_history_budget.py": [
@@ -1345,8 +1480,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/voice_client_config.py": [
-1791489686594621019,
-12665,
+1796139982263977971,
+12918,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/voice_live.py": [
@@ -1355,8 +1490,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/voice_mode.py": [
-1791576071720607456,
-71381,
+1796139982264248631,
+71099,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/voice_mode_transcript.py": [
@@ -1365,8 +1500,8 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/wake_word.py": [
-1791576071720834086,
-41695,
+1796139982264379878,
+41651,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/wake_word_engines.py": [
@@ -1375,18 +1510,18 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/web_result_cache.py": [
-1791489686595743500,
-12707,
+1793650365897184905,
+14485,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/web_tools.py": [
-1791576071721042674,
-29848,
+1796139982264498041,
+30199,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/web_tools_extract.py": [
-1791835288408445365,
-11383,
+1796139982264612580,
+16202,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/web_tools_rescue.py": [
@@ -1395,28 +1530,28 @@ false
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/web_tools_truncate.py": [
-1791576071721506642,
-9887,
+1793650365897711301,
+10178,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/website_policy.py": [
-1791489686596567434,
-8364,
+1793650365898662754,
+8834,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/working_diff.py": [
-1791835288408702991,
-5310,
+1796139982264709411,
+6228,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/write_approval.py": [
-1791489686596921774,
-18928,
+1796139982264889157,
+19128,
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/x_search_tool.py": [
-1791576071721691854,
-14975,
+1793650365898856769,
+14956,
 true
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/xai_http.py": [
@@ -1425,13 +1560,8 @@ true
 false
 ],
 "/Users/liangzhu/.hermes/hermes-agent/tools/xai_video_tools.py": [
-1791489686597483327,
-4413,
-true
-],
-"/Users/liangzhu/.hermes/hermes-agent/tools/yuanbao_tools.py": [
-1792612856690891663,
-21491,
+1796139982265130359,
+4505,
 true
 ]
 }

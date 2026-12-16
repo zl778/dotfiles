@@ -32,6 +32,9 @@ fields, and package health checks. It does not render documents itself
 - You need to read reviewers' comments, or add/delete comments.
 - A `.docx` won't open or behaves oddly and you need corruption triage.
 - The document needs a table of contents or "Page X of Y" footers.
+- The output must be a Chinese formal document (公文 / 标书 / 施工组织设计 /
+  report) that is typeset rather than plain — see Chinese / CJK formal
+  documents below.
 - Not for: `.doc` (legacy), `.odt`, or WYSIWYG layout work.
 
 ## Prerequisites
@@ -129,6 +132,19 @@ python scripts/docx_validate.py out.docx
    `--structure`, and run `docx_validate.py` on anything you produced
    via revision/comment surgery.
 
+## Chinese / CJK formal documents
+
+For 公文 / 标书 / 报告 style output the default template is wrong in
+nearly every dimension: fonts need an `eastAsia` face (宋体 body, 黑体
+headings) with Times New Roman for Latin, headings must be black rather
+than the built-in blue, body wants 首行缩进 2 字符 at 1.5 line spacing,
+and tables need fixed grids and 8–9 pt type to hold Chinese text. Build
+these documents with your own `python-docx` helpers rather than the
+JSON spec, then verify by rendering. Full working recipe — helper
+functions for fonts, fixed table grids, TOC-with-real-page-numbers,
+landscape drawing sections, and the PDF page-by-page QA loop — is in
+`references/python-docx-cjk-typesetting.md`.
+
 ## Converting to PDF
 
 No script needed. When LibreOffice is installed, convert headlessly:
@@ -160,7 +176,11 @@ cannot render PDFs, and layout fidelity requires a real renderer.
   `toc`/`footer_page_numbers` spec options write *field codes*.
   Word/LibreOffice populates the actual entries and numbers when the
   file is opened (Word may prompt to update fields); python-docx never
-  computes them, so placeholder text shows until then.
+  computes them, so placeholder text shows until then. When the
+  deliverable must look complete on open (bid documents, reports sent to
+  a third party), write the real entries *as the field result* and
+  compute their page numbers with a two-pass build — recipe in
+  `references/python-docx-cjk-typesetting.md`.
 - **Validation is a health check, not schema validation.**
   `docx_validate.py` verifies the zip, required parts, relationship
   targets, image magic bytes, and referenced styles. It is NOT XSD
@@ -176,6 +196,38 @@ cannot render PDFs, and layout fidelity requires a real renderer.
   which resets runs in that cell to plain formatting.
 - **Encoding.** All JSON specs/values files are read as UTF-8 explicitly;
   never rely on locale defaults when writing your own glue code.
+- **`cell.width` alone does not set column widths.** Setting widths per
+  cell leaves `w:tblGrid` at its equal-width default, and Word/LibreOffice
+  lay the table out from the grid — long Chinese text then wraps to one
+  character per line and cells grow half a page tall. Always write
+  `w:tblGrid/w:gridCol` widths (1 cm = 567 twips) plus `w:tblLayout
+  type=fixed` and a `w:tblW` total; helper in
+  `references/python-docx-cjk-typesetting.md`.
+- **Table rows split across pages.** Without `w:cantSplit` in `w:trPr`, a
+  row breaks at a page boundary and the continuation shows blank cells
+  under a repeated header — looks like a corrupted table. Add `cantSplit`
+  to every row and `w:tblHeader` to the header row (they are not the
+  default).
+- **`add_page_break()` between sections creates blank pages.** It inserts
+  its own empty paragraph; when the previous section ends near the page
+  foot that paragraph lands alone on the next page and you ship a blank
+  sheet. Set `paragraph_format.page_break_before = True` on the heading
+  paragraph instead — same break, no extra content.
+- **Fill-in and signature lines built from characters look ragged.**
+  Fullwidth `＿` renders as separated dashes and ASCII underscores differ
+  in length per label. Use a right tab stop at the usable width with an
+  underlined tab run, or a `w:tcBorders` bottom border on a table cell —
+  recipe in `references/python-docx-cjk-typesetting.md` §3b.
+- **Two-pass TOC maps everything to one page.** The TOC page itself
+  contains every heading string, so searching from page 1 finds them all
+  there. Anchor the body start on a sentence unique to the first body
+  paragraph, then walk forward — see §3 of the same reference.
+- **New sections inherit the previous one's page setup.** `add_section()`
+  copies `titlePg` too, so a cover's "different first page" silently
+  strips the header/page number off the first page of a following
+  landscape or appendix section. Set
+  `section.different_first_page_header_footer` explicitly on every new
+  section instead of assuming inheritance.
 - **Don't unzip-and-sed the XML.** Edit through the scripts (or
   python-docx); raw text substitution in `document.xml` corrupts files
   easily. Use `patch`/`write_file` only for the JSON inputs, never on the

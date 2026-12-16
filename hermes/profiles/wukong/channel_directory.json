@@ -1,4 +1,13 @@
 {
-  "updated_at": "2026-11-01T04:32:11.453566",
-  "platforms": {}
+  "updated_at": "2026-12-15T21:19:49.833594",
+  "platforms": {
+    "weixin": [
+      {
+        "id": "o9cq806YCLY_CHfufcpaVwosjBZQ@im.wechat",
+        "name": "o9cq806YCLY_CHfufcpaVwosjBZQ@im.wechat",
+        "type": "dm",
+        "thread_id": null
+      }
+    ]
+  }
 }

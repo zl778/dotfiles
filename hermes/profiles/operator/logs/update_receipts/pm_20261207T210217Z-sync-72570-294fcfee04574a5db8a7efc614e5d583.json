@@ -1,0 +1,18 @@
+{
+  "exit_code": 0,
+  "feature_list": null,
+  "finished_at": "2026-12-07T21:02:17.386669+00:00",
+  "kind": "sync",
+  "outcome": "ok",
+  "platform": null,
+  "refusal": null,
+  "schema": 1,
+  "started_at": "2026-12-07T21:02:17.332717+00:00",
+  "steps": [],
+  "update_id": null,
+  "venv_rebuild": {
+    "ok": false,
+    "reason": "inactive plugin"
+  },
+  "warnings": []
+}

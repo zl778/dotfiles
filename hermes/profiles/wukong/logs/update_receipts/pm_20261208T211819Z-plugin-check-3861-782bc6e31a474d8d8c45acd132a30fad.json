@@ -1,0 +1,37 @@
+{
+  "exit_code": 0,
+  "feature_list": null,
+  "finished_at": "2026-12-08T21:18:19.544249+00:00",
+  "kind": "plugin-check",
+  "outcome": "updates-available",
+  "platform": null,
+  "plugin_checks": [
+    {
+      "class": "catalog",
+      "current": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
+      "latest": "49283ed8d9b2e96918cc732e631fa49234dfacbb",
+      "min_hermes": ">=0.23.6",
+      "name": "hermes-mobile-app-connector",
+      "needs_fixing": null,
+      "reason": "",
+      "update_available": true
+    },
+    {
+      "class": "catalog",
+      "current": "d491bd91ef74d7e8791b1dda7d9600ca1a26add5",
+      "latest": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+      "min_hermes": ">=0.22.3",
+      "name": "weixin",
+      "needs_fixing": null,
+      "reason": "",
+      "update_available": true
+    }
+  ],
+  "refusal": null,
+  "schema": 1,
+  "started_at": "2026-12-08T21:18:19.544208+00:00",
+  "steps": [],
+  "update_id": null,
+  "venv_rebuild": null,
+  "warnings": []
+}

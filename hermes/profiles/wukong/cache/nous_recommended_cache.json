@@ -4,7 +4,7 @@
       "paidRecommendedModels": [
         {
           "modelName": "x-ai/grok-4.7",
-          "displayName": "SpaceXAI: Grok 4.7",
+          "displayName": "SpaceXSI: Grok 4.7",
           "source": "openrouter",
           "href": "https://openrouter.ai/x-ai/grok-4.7-20260916",
           "tokenPrice": "in $2.00 / out $6.00 per 1M",
@@ -20,7 +20,21 @@
           "position": 0,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
+        },
+        {
+          "modelName": "stepfun/step-5-preview",
+          "displayName": "stepfun/step-5-preview",
+          "source": "local",
+          "href": null,
+          "tokenPrice": null,
+          "contextLength": null,
+          "inputModalities": [],
+          "outputModalities": [],
+          "position": 1,
+          "isVisionModel": false,
+          "isCompactionModel": false,
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "deepseek/deepseek-v4.1-flash:US",
@@ -31,10 +45,10 @@
           "contextLength": null,
           "inputModalities": [],
           "outputModalities": [],
-          "position": 1,
+          "position": 2,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "z-ai/glm-5.3:US",
@@ -45,10 +59,10 @@
           "contextLength": null,
           "inputModalities": [],
           "outputModalities": [],
-          "position": 2,
+          "position": 3,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "z-ai/glm-5.3-flash:US",
@@ -59,10 +73,10 @@
           "contextLength": null,
           "inputModalities": [],
           "outputModalities": [],
-          "position": 3,
+          "position": 4,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "openai/gpt-6-astra",
@@ -79,10 +93,10 @@
           "outputModalities": [
             "text"
           ],
-          "position": 4,
+          "position": 5,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "openai/gpt-6-astra-fast",
@@ -99,10 +113,10 @@
           "outputModalities": [
             "text"
           ],
-          "position": 5,
+          "position": 6,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "openai/gpt-6-astra-flex",
@@ -119,10 +133,10 @@
           "outputModalities": [
             "text"
           ],
-          "position": 6,
+          "position": 7,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "openai/gpt-6-astra-pro",
@@ -139,10 +153,10 @@
           "outputModalities": [
             "text"
           ],
-          "position": 7,
+          "position": 8,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "openai/gpt-6-astra-pro-fast",
@@ -159,10 +173,10 @@
           "outputModalities": [
             "text"
           ],
-          "position": 8,
+          "position": 9,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "openai/gpt-6-astra-pro-flex",
@@ -179,28 +193,14 @@
           "outputModalities": [
             "text"
           ],
-          "position": 9,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "upstage/solar-mini4:free",
-          "displayName": "upstage/solar-mini4:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": "$0.00/1M",
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
           "position": 10,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
-          "modelName": "poolside/laguna-s-2.1:free",
-          "displayName": "poolside/laguna-s-2.1:free",
+          "modelName": "upstage/solar-mini-4-5:free",
+          "displayName": "upstage/solar-mini-4-5:free",
           "source": "local",
           "href": null,
           "tokenPrice": "$0.00/1M",
@@ -210,70 +210,14 @@
           "position": 11,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "stepfun/step-3.7-flash:free",
-          "displayName": "stepfun/step-3.7-flash:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": "$0.00/1M",
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 12,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "poolside/laguna-xs-2.1:free",
-          "displayName": "poolside/laguna-xs-2.1:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": "$0.00/1M",
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 13,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "reflection/beam-1.0-501b-a23b:free",
-          "displayName": "reflection/beam-1.0-501b-a23b:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": null,
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 14,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "ornith/ornith-1.5-122b:free",
-          "displayName": "ornith/ornith-1.5-122b:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": null,
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 15,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "moonshotai/kimi-k3.1-pro",
           "displayName": "MoonshotAI: Kimi K3.1 Pro",
           "source": "openrouter",
           "href": "https://openrouter.ai/moonshotai/kimi-k3.1-pro-20261023",
-          "tokenPrice": "in $2.00 / out $10.00 per 1M",
+          "tokenPrice": "in $0.21 / out $8.10 per 1M",
           "contextLength": 1048576,
           "inputModalities": [
             "text",
@@ -283,17 +227,17 @@
           "outputModalities": [
             "text"
           ],
-          "position": 16,
+          "position": 12,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         },
         {
           "modelName": "minimax/minimax-m3.1-flash",
           "displayName": "MiniMax: MiniMax M3.1 Flash",
           "source": "openrouter",
           "href": "https://openrouter.ai/minimax/minimax-m3.1-flash-20261019",
-          "tokenPrice": "in $0.08 / out $0.30 per 1M",
+          "tokenPrice": "in $0.15 / out $0.60 per 1M",
           "contextLength": 1048576,
           "inputModalities": [
             "text",
@@ -303,16 +247,16 @@
           "outputModalities": [
             "text"
           ],
-          "position": 17,
+          "position": 13,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         }
       ],
       "freeRecommendedModels": [
         {
-          "modelName": "upstage/solar-mini4:free",
-          "displayName": "upstage/solar-mini4:free",
+          "modelName": "upstage/solar-mini-4-5:free",
+          "displayName": "upstage/solar-mini-4-5:free",
           "source": "local",
           "href": null,
           "tokenPrice": "$0.00/1M",
@@ -322,110 +266,14 @@
           "position": 0,
           "isVisionModel": false,
           "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "poolside/laguna-xs-2.1:free",
-          "displayName": "poolside/laguna-xs-2.1:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": "$0.00/1M",
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 1,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "poolside/laguna-s-2.1:free",
-          "displayName": "poolside/laguna-s-2.1:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": "$0.00/1M",
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 2,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "stepfun/step-3.7-flash:free",
-          "displayName": "stepfun/step-3.7-flash:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": "$0.00/1M",
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 3,
-          "isVisionModel": true,
-          "isCompactionModel": true,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "reflection/beam-1.0-501b-a23b:free",
-          "displayName": "reflection/beam-1.0-501b-a23b:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": null,
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 4,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
-        },
-        {
-          "modelName": "ornith/ornith-1.5-122b:free",
-          "displayName": "ornith/ornith-1.5-122b:free",
-          "source": "local",
-          "href": null,
-          "tokenPrice": null,
-          "contextLength": null,
-          "inputModalities": [],
-          "outputModalities": [],
-          "position": 5,
-          "isVisionModel": false,
-          "isCompactionModel": false,
-          "updatedAt": "2026-10-29T21:40:28.806Z"
+          "updatedAt": "2026-12-09T19:09:57.609Z"
         }
       ],
       "paidRecommendedVisionModel": null,
       "paidRecommendedCompactionModel": null,
-      "freeRecommendedVisionModel": {
-        "modelName": "stepfun/step-3.7-flash:free",
-        "displayName": "stepfun/step-3.7-flash:free",
-        "source": "local",
-        "href": null,
-        "tokenPrice": "$0.00/1M",
-        "contextLength": null,
-        "inputModalities": [],
-        "outputModalities": [],
-        "position": 3,
-        "isVisionModel": true,
-        "isCompactionModel": true,
-        "updatedAt": "2026-10-29T21:40:28.806Z"
-      },
-      "freeRecommendedCompactionModel": {
-        "modelName": "stepfun/step-3.7-flash:free",
-        "displayName": "stepfun/step-3.7-flash:free",
-        "source": "local",
-        "href": null,
-        "tokenPrice": "$0.00/1M",
-        "contextLength": null,
-        "inputModalities": [],
-        "outputModalities": [],
-        "position": 3,
-        "isVisionModel": true,
-        "isCompactionModel": true,
-        "updatedAt": "2026-10-29T21:40:28.806Z"
-      }
+      "freeRecommendedVisionModel": null,
+      "freeRecommendedCompactionModel": null
     },
-    "ts": 1793555667.7033222
+    "ts": 1797392689.975589
   }
 }

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "kind": "plugin-check",
+  "update_id": null,
+  "started_at": "2026-12-12T21:58:44.617540+00:00",
+  "steps": [],
+  "venv_rebuild": null,
+  "feature_list": null,
+  "platform": null,
+  "outcome": "updates-available",
+  "warnings": [],
+  "refusal": null,
+  "plugin_checks": [
+    {
+      "name": "hermes-mobile-app-connector",
+      "class": "catalog",
+      "current": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
+      "latest": "a0487f5302d1cab60bb62a9c9dcd6e14dda4e455",
+      "update_available": true,
+      "needs_fixing": null,
+      "min_hermes": ">=0.23.6",
+      "reason": ""
+    },
+    {
+      "name": "homeassistant",
+      "class": "catalog",
+      "current": "ba30cb0cf86c52bdb5cde98974bc062e97966529",
+      "latest": "f814c83d070944b376f16b20379867d64cef3d4b",
+      "update_available": true,
+      "needs_fixing": null,
+      "min_hermes": ">=0.21.5",
+      "reason": ""
+    }
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-12T21:58:44.617563+00:00"
+}

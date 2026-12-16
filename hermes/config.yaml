@@ -1,9 +1,8 @@
 model:
-  default: gpt-5.6-luna
+  default: gpt-6.2-sol
   provider: openai-codex
   base_url: ''
   api_key: ''
-  api_mode: chat_completions
 providers:
   api.siliconflow.cn:
     api: https://api.siliconflow.cn/v1
@@ -98,6 +97,7 @@ browser:
     loopback_host_alias: host.docker.internal
   cloud_provider: local
   use_gateway: false
+  executable_path: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
 checkpoints:
   enabled: false
   max_snapshots: 20
@@ -268,7 +268,7 @@ display:
   credits_notices: true
   turn_completion_explainer: true
   show_cost: true
-  skin: default
+  skin: poseidon
   language: zh
   tui_status_indicator: kaomoji
   cli_refresh_interval: 1
@@ -295,6 +295,7 @@ display:
   tool_progress: all
   cleanup_progress: false
   background_process_notifications: concise
+  battery: true
 dashboard:
   theme: default
   show_token_analytics: false
@@ -363,6 +364,7 @@ voice:
   beep_enabled: true
   silence_threshold: 200
   silence_duration: 3
+  voice_chat_mode: chained
 human_delay:
   mode: 'off'
   min_ms: 800
@@ -385,7 +387,6 @@ delegation:
   api_key: ''
   api_mode: ''
   inherit_mcp_toolsets: true
-  max_iterations: 250
   child_timeout_seconds: 600
   reasoning_effort: ''
   max_concurrent_children: 5
@@ -519,6 +520,7 @@ gateway:
   media_delivery_allow_dirs: []
   trust_recent_files: true
   trust_recent_files_seconds: 600
+  multiplex_profiles: true
 streaming:
   enabled: false
   transport: auto
@@ -562,7 +564,7 @@ secrets:
 paste_collapse_threshold: 5
 paste_collapse_threshold_fallback: 5
 paste_collapse_char_threshold: 2000
-_config_version: 51
+_config_version: 59
 session_reset:
   mode: none
   idle_minutes: 1440
@@ -617,8 +619,12 @@ known_plugin_toolsets:
     - homeassistant
 plugins:
   enabled:
+    - google
     - herdr-agent-state
+    - hermes-mobile-app-connector
     - platforms/photon
+    - qqbot
+    - weixin
   disabled: []
 custom_providers:
   - name: Api.siliconflow.cn
@@ -655,7 +661,13 @@ telemetry:
   shared_metrics:
     enabled: false
     send: false
+    offer_version: 2
 _left_core_scoped:
   - homeassistant
 _left_core_installed:
   - homeassistant
+  - weixin
+_default_plugins_installed:
+  - google
+  - hermes-mobile-app-connector
+  - qqbot

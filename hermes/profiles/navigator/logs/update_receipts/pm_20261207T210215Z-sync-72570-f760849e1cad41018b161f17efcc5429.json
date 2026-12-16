@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "feature_list": [
+    "computer-use",
+    "telegram"
+  ],
+  "finished_at": "2026-12-07T21:02:15.578073+00:00",
+  "kind": "sync",
+  "outcome": "ok",
+  "platform": null,
+  "refusal": null,
+  "schema": 1,
+  "started_at": "2026-12-07T21:02:15.517216+00:00",
+  "steps": [],
+  "update_id": null,
+  "venv_rebuild": {
+    "ok": false,
+    "reason": "already in sync"
+  },
+  "warnings": []
+}
